@@ -12,6 +12,9 @@ payload:
   - +.butterfly-static.cn
   - +.butterflyai.cn
   - +.chatglm.cn
+  - +.chatterfly.cn
+  - +.chatterfly.tencent.com
+  - +.chatterflycdn.com
   - +.clawhub-mirror.com
   - +.codebuddy.cn
   - +.coze-dns-01.com
@@ -111,6 +114,7 @@ payload:
   - +.trae.com.cn
   - +.trae.guru
   - +.workbuddy.cn
+  - +.workbuddy.host
   - +.xiaoaiassist.com
   - +.xiaohuanxiong.com
   - +.xiaomimimo.com

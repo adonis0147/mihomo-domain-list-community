@@ -9,7 +9,9 @@ payload:
   - +.icloud-sandbox.com
   - +.icloud.ch
   - +.icloud.com
+  - +.icloud.com.akadns.net
   - +.icloud.com.cn
+  - +.icloud.com.edgekey.net
   - +.icloud.de
   - +.icloud.ee
   - +.icloud.fi
@@ -50,4 +52,3 @@ payload:
   - +.myicloud.net
   - +.mylcloud.net
   - +.wwwicloud.com
-  - www-cdn.icloud.com.akadns.net

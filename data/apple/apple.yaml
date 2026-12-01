@@ -92,6 +92,7 @@ payload:
   - +.apple-store.net
   - +.apple-store.wang
   - +.apple-studies.com
+  - +.apple-support.akadns.net
   - +.apple-usa.net
   - +.apple-watch.com.ru
   - +.apple.ae
@@ -115,6 +116,7 @@ payload:
   - +.apple.co.uk
   - +.apple.com
   - +.apple.com.af
+  - +.apple.com.akadns.net
   - +.apple.com.au
   - +.apple.com.bo
   - +.apple.com.br
@@ -122,6 +124,7 @@ payload:
   - +.apple.com.co
   - +.apple.com.de
   - +.apple.com.do
+  - +.apple.com.edgekey.net
   - +.apple.com.gr
   - +.apple.com.gy
   - +.apple.com.jm
@@ -723,6 +726,7 @@ payload:
   - +.casquesbeatsaudio.com
   - +.catalina.hk
   - +.cdn-apple.com
+  - +.cdn-apple.com.akadns.net
   - +.cheap-beats-by-dre.net
   - +.cheap-beatsbydre.com
   - +.cheapbagshoes.com
@@ -938,7 +942,9 @@ payload:
   - +.icloud-sandbox.com
   - +.icloud.ch
   - +.icloud.com
+  - +.icloud.com.akadns.net
   - +.icloud.com.cn
+  - +.icloud.com.edgekey.net
   - +.icloud.de
   - +.icloud.ee
   - +.icloud.fi
@@ -1165,6 +1171,7 @@ payload:
   - +.lojaiphone.com.br
   - +.lovebeatsdr.com
   - +.lovemarca.com
+  - +.ls-apple.com.akadns.net
   - +.mac-mini.com
   - +.mac.com
   - +.mac.com.au
@@ -1311,6 +1318,7 @@ payload:
   - +.onlinemonsterbeatsonsale.com
   - +.onlyiphone5case.com
   - +.onsalekey.com
+  - +.origin-apple.com.akadns.net
   - +.outletbeatsshop.com
   - +.overapple.com
   - +.pascherbeatsmonster.com
@@ -1322,6 +1330,7 @@ payload:
   - +.promonsterbeatsbydre.com
   - +.prostudiobeatscybersale.com
   - +.pullstring.net
+  - +.push-apple.com.akadns.net
   - +.quatrowireless.com
   - +.quicktime.cc
   - +.quicktime.com
@@ -1433,7 +1442,6 @@ payload:
   - app-site-association.cdn-apple.com
   - appldnld.apple.com
   - appldnld.g.aaplimg.com
-  - apple.com.akadns.net
   - appleid.cdn-apple.com
   - appleworldwidedeveloper.hb-api.omtrdc.net
   - appleworldwidedeveloper.sc.omtrdc.net
@@ -1478,7 +1486,6 @@ payload:
   - cma.itunes.apple.com
   - cn-smp-paymentservices.apple.com
   - communities.apple.com
-  - configuration-lb.ls-apple.com.akadns.net
   - configuration.apple.com.akadns.net
   - configuration.apple.com
   - configuration.ls.apple.com
@@ -1592,7 +1599,6 @@ payload:
   - probe.siri.apple.com
   - prod-support.apple-support.akadns.net
   - publicassets.cdn-apple.com
-  - push-apple.com.akadns.net
   - radio.itunes.apple.com
   - s.mzstatic.com
   - s1.mzstatic.com
@@ -1655,7 +1661,6 @@ payload:
   - weather-map.apple.com
   - weather-map2.apple.com
   - weatherkit.apple.com
-  - www-cdn.icloud.com.akadns.net
   - www.apple.com.edgekey.net.globalredir.akadns.net
   - www.apple.com
   - www.support.apple.com

@@ -279,6 +279,7 @@ payload:
   - +.alibabacloud.com.sg
   - +.alibabacloud.com.tw
   - +.alibabacloud.com
+  - +.alibabacloudsso.com
   - +.alicloud.com
   - +.alienware.ae
   - +.alienware.at
@@ -538,6 +539,7 @@ payload:
   - +.apple-store.net
   - +.apple-store.wang
   - +.apple-studies.com
+  - +.apple-support.akadns.net
   - +.apple-usa.net
   - +.apple-watch.com.ru
   - +.apple.ae
@@ -561,6 +563,7 @@ payload:
   - +.apple.co.uk
   - +.apple.com
   - +.apple.com.af
+  - +.apple.com.akadns.net
   - +.apple.com.au
   - +.apple.com.bo
   - +.apple.com.br
@@ -568,6 +571,7 @@ payload:
   - +.apple.com.co
   - +.apple.com.de
   - +.apple.com.do
+  - +.apple.com.edgekey.net
   - +.apple.com.gr
   - +.apple.com.gy
   - +.apple.com.jm
@@ -1861,6 +1865,7 @@ payload:
   - +.cdkworkshop.com
   - +.cdmatech.com
   - +.cdn-apple.com
+  - +.cdn-apple.com.akadns.net
   - +.cdn-vk.net
   - +.cdn-vk.ru
   - +.cdninstagram.com
@@ -3947,7 +3952,9 @@ payload:
   - +.icloud-sandbox.com
   - +.icloud.ch
   - +.icloud.com
+  - +.icloud.com.akadns.net
   - +.icloud.com.cn
+  - +.icloud.com.edgekey.net
   - +.icloud.de
   - +.icloud.ee
   - +.icloud.fi
@@ -4762,6 +4769,7 @@ payload:
   - +.lovemarca.com
   - +.lovina.app
   - +.lrfdsoftware.com
+  - +.ls-apple.com.akadns.net
   - +.luckysrv.de
   - +.lunchwithpype.com
   - +.lvcampaign.com
@@ -5657,6 +5665,7 @@ payload:
   - +.oracleimg.com
   - +.oracleinfinity.io
   - +.orbitera.com
+  - +.origin-apple.com.akadns.net
   - +.orithegame.com
   - +.orthopaedic-cadcam.com
   - +.orthotics-cadcam.com
@@ -5833,6 +5842,7 @@ payload:
   - +.publicsuffix.org
   - +.publishproxy.com
   - +.pullstring.net
+  - +.push-apple.com.akadns.net
   - +.pushgrow.io
   - +.pv-cdn.net
   - +.pwabuilder.com
@@ -7661,7 +7671,6 @@ payload:
   - app-site-association.cdn-apple.com
   - appldnld.apple.com
   - appldnld.g.aaplimg.com
-  - apple.com.akadns.net
   - appleid.cdn-apple.com
   - apps.mzstatic.com
   - apps5.oingo.com
@@ -7743,7 +7752,6 @@ payload:
   - collaborate.download.prss.microsoft.com
   - collaborateppe.download.prss.microsoft.com
   - communities.apple.com
-  - configuration-lb.ls-apple.com.akadns.net
   - configuration.apple.com.akadns.net
   - configuration.apple.com
   - configuration.ls.apple.com
@@ -8042,7 +8050,6 @@ payload:
   - prod-support.apple-support.akadns.net
   - prod.databe.floonet.goog
   - publicassets.cdn-apple.com
-  - push-apple.com.akadns.net
   - qiao-cn.com
   - qpx.googleflights.net
   - r0.mail.ru
@@ -8205,7 +8212,6 @@ payload:
   - weatherkit.apple.com
   - whiteline.mail.ru
   - windbg.download.prss.microsoft.com
-  - www-cdn.icloud.com.akadns.net
   - www-google-analytics.l.google.com
   - www-googletagmanager.l.google.com
   - www.apple.com.edgekey.net.globalredir.akadns.net

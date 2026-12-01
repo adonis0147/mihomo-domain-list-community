@@ -44,8 +44,6 @@ payload:
   - +.123912.com
   - +.123952.com
   - +.123957.com
-  - +.123juzi.com
-  - +.123juzi.net
   - +.123pan.com
   - +.123panpay.com
   - +.123u.com
@@ -1382,6 +1380,7 @@ payload:
   - +.chat.top
   - +.chatdrama.net
   - +.chatqidian.net
+  - +.chatterflycdn.com
   - +.chatwrite.net
   - +.chatxiaoxiang.com
   - +.chaz.fun
@@ -2562,6 +2561,7 @@ payload:
   - +.gitcode.net
   - +.gitee.com
   - +.gitee.io
+  - +.giteeusercontent.com
   - +.gitv.tv
   - +.gk100.com
   - +.globrand.com
@@ -6032,6 +6032,7 @@ payload:
   - +.wonnder.com
   - +.wooyun.org
   - +.woozooo.com
+  - +.workbuddy.host
   - +.worktile.com
   - +.wosaimg.com
   - +.woshipm.com
