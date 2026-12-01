@@ -37,6 +37,7 @@ payload:
   - +.jiayuan.com
   - +.jike.city
   - +.jikecdn.com
+  - +.jyimg.com
   - +.krcom.cn
   - +.laiyagushi.com
   - +.log.mix.sina.com.cn
@@ -62,6 +63,7 @@ payload:
   - +.sbeacon.sina.com.cn
   - +.sdkclick.mobile.sina.cn
   - +.shihuo.cn
+  - +.shihuocdn.cn
   - +.sina
   - +.sina.cn
   - +.sina.com
@@ -86,6 +88,7 @@ payload:
   - +.uneed.com
   - +.uneedx.com
   - +.videoself.cn
+  - +.vipbaihe.com
   - +.vzuu.com
   - +.wapwbclick.mobile.sina.cn
   - +.wbclick.mobile.sina.cn
