@@ -12148,9 +12148,11 @@ payload:
   - DOMAIN-SUFFIX,tapsell.ir
   - DOMAIN-SUFFIX,yektanet.com
   - DOMAIN-SUFFIX,agentclientprotocol.com
+  - DOMAIN-SUFFIX,ai.meta.com
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aicode.googleapis.com
   - DOMAIN-SUFFIX,aida.googleapis.com
+  - DOMAIN-SUFFIX,aidemos.meta.com
   - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
   - DOMAIN-SUFFIX,aistudio.google.com
   - DOMAIN-SUFFIX,ant.dev
@@ -12263,6 +12265,7 @@ payload:
   - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
   - DOMAIN-SUFFIX,langchain.com
   - DOMAIN-SUFFIX,liveperson.net
+  - DOMAIN-SUFFIX,llama.com
   - DOMAIN-SUFFIX,lmstudio.ai
   - DOMAIN-SUFFIX,lovart.ai
   - DOMAIN-SUFFIX,lpsnmedia.net
@@ -12323,6 +12326,7 @@ payload:
   - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-SUFFIX,typesafe.ai
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com
   - DOMAIN-SUFFIX,x.ai
@@ -12368,9 +12372,11 @@ payload:
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
   - DOMAIN-SUFFIX,agentclientprotocol.com
+  - DOMAIN-SUFFIX,ai.meta.com
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aicode.googleapis.com
   - DOMAIN-SUFFIX,aida.googleapis.com
+  - DOMAIN-SUFFIX,aidemos.meta.com
   - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
   - DOMAIN-SUFFIX,aistudio.google.com
   - DOMAIN-SUFFIX,ant.dev
@@ -12483,6 +12489,7 @@ payload:
   - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
   - DOMAIN-SUFFIX,langchain.com
   - DOMAIN-SUFFIX,liveperson.net
+  - DOMAIN-SUFFIX,llama.com
   - DOMAIN-SUFFIX,lmstudio.ai
   - DOMAIN-SUFFIX,lovart.ai
   - DOMAIN-SUFFIX,lpsnmedia.net
@@ -12543,6 +12550,7 @@ payload:
   - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-SUFFIX,typesafe.ai
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com
   - DOMAIN-SUFFIX,x.ai
@@ -21721,6 +21729,7 @@ payload:
   - DOMAIN-SUFFIX,vfabric.net
   - DOMAIN-SUFFIX,vfsforgit.com
   - DOMAIN-SUFFIX,vfsforgit.org
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,videobreakdown.com
   - DOMAIN-SUFFIX,videochampion.com
   - DOMAIN-SUFFIX,videoindexer.ai
@@ -22345,6 +22354,7 @@ payload:
   - DOMAIN-SUFFIX,yb-payment.ru
   - DOMAIN-SUFFIX,yccdn.ru
   - DOMAIN-SUFFIX,yclients.com
+  - DOMAIN-SUFFIX,yclients.ru
   - DOMAIN-SUFFIX,ydb.tech
   - DOMAIN-SUFFIX,yho.com
   - DOMAIN-SUFFIX,yimg.com
@@ -51982,6 +51992,7 @@ payload:
   - DOMAIN-SUFFIX,biz.weibo.com
   - DOMAIN-SUFFIX,bjcathay.com
   - DOMAIN-SUFFIX,bjinfobank.com
+  - DOMAIN-SUFFIX,bjsubway.com
   - DOMAIN-SUFFIX,bjyouth.net
   - DOMAIN-SUFFIX,bkapigw.com
   - DOMAIN-SUFFIX,bkapps.com
@@ -53507,6 +53518,7 @@ payload:
   - DOMAIN-SUFFIX,gcores.com
   - DOMAIN-SUFFIX,gdjdxy.com
   - DOMAIN-SUFFIX,gdliontech.com
+  - DOMAIN-SUFFIX,gdpass.com
   - DOMAIN-SUFFIX,gdrc.com
   - DOMAIN-SUFFIX,gdt.qq.com
   - DOMAIN-SUFFIX,gdtimg.com
@@ -53649,6 +53661,9 @@ payload:
   - DOMAIN-SUFFIX,gzcqs.com
   - DOMAIN-SUFFIX,gzjkoa.com
   - DOMAIN-SUFFIX,gzlzfm.com
+  - DOMAIN-SUFFIX,gzmtr.cc
+  - DOMAIN-SUFFIX,gzmtr.com
+  - DOMAIN-SUFFIX,gzmtrticket.com
   - DOMAIN-SUFFIX,gztv.com
   - DOMAIN-SUFFIX,gzwanju.com
   - DOMAIN-SUFFIX,gzyowin.com
@@ -54816,6 +54831,7 @@ payload:
   - DOMAIN-SUFFIX,lingkou.xyz
   - DOMAIN-SUFFIX,linglong.space
   - DOMAIN-SUFFIX,linglonglife.com
+  - DOMAIN-SUFFIX,lingnanpass.com
   - DOMAIN-SUFFIX,lingshoujia.com
   - DOMAIN-SUFFIX,lingxigames.com
   - DOMAIN-SUFFIX,lingxing.com
@@ -55943,6 +55959,7 @@ payload:
   - DOMAIN-SUFFIX,shenjing.com
   - DOMAIN-SUFFIX,shenmayouxi.com
   - DOMAIN-SUFFIX,shenzhenair.com
+  - DOMAIN-SUFFIX,shenzhenmc.com
   - DOMAIN-SUFFIX,shenzhentong.com
   - DOMAIN-SUFFIX,sheui.com
   - DOMAIN-SUFFIX,shfft.com
@@ -56179,6 +56196,7 @@ payload:
   - DOMAIN-SUFFIX,szhdy.com
   - DOMAIN-SUFFIX,szhk.com
   - DOMAIN-SUFFIX,szlcsc.com
+  - DOMAIN-SUFFIX,szmc.net
   - DOMAIN-SUFFIX,sznews.com
   - DOMAIN-SUFFIX,szpgm.com
   - DOMAIN-SUFFIX,szu.app
@@ -57452,6 +57470,7 @@ payload:
   - DOMAIN-SUFFIX,youzu.com
   - DOMAIN-SUFFIX,yowhale.com
   - DOMAIN-SUFFIX,yoyojie.com
+  - DOMAIN-SUFFIX,yoyoticket.com
   - DOMAIN-SUFFIX,yoyou.com
   - DOMAIN-SUFFIX,ypppt.com
   - DOMAIN-SUFFIX,yqb.com
@@ -83019,6 +83038,7 @@ payload:
   - DOMAIN-SUFFIX,viber.co
   - DOMAIN-SUFFIX,viber.com
   - DOMAIN-SUFFIX,viber.me
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,video-jav.net
   - DOMAIN-SUFFIX,video-one.com
   - DOMAIN-SUFFIX,video.fc2.com
@@ -85059,6 +85079,7 @@ payload:
   - DOMAIN-SUFFIX,yb-payment.ru
   - DOMAIN-SUFFIX,yccdn.ru
   - DOMAIN-SUFFIX,yclients.com
+  - DOMAIN-SUFFIX,yclients.ru
   - DOMAIN-SUFFIX,ycombinator.com
   - DOMAIN-SUFFIX,ydb.tech
   - DOMAIN-SUFFIX,ydn.com.tw
@@ -87739,6 +87760,7 @@ payload:
   - DOMAIN-SUFFIX,bjd.com.cn
   - DOMAIN-SUFFIX,bjinfobank.com
   - DOMAIN-SUFFIX,bjnews.com.cn
+  - DOMAIN-SUFFIX,bjsubway.com
   - DOMAIN-SUFFIX,bjyouth.net
   - DOMAIN-SUFFIX,bkapigw.com
   - DOMAIN-SUFFIX,bkapps.com
@@ -88794,6 +88816,7 @@ payload:
   - DOMAIN-SUFFIX,ctripteam.com
   - DOMAIN-SUFFIX,ctsbw.com
   - DOMAIN-SUFFIX,ctsec.com
+  - DOMAIN-SUFFIX,cttic.cn
   - DOMAIN-SUFFIX,ctvpost.com
   - DOMAIN-SUFFIX,ctwcdn.cn
   - DOMAIN-SUFFIX,ctxcdn.cn
@@ -89729,6 +89752,7 @@ payload:
   - DOMAIN-SUFFIX,gdctyiptv.cn
   - DOMAIN-SUFFIX,gdjdxy.com
   - DOMAIN-SUFFIX,gdliontech.com
+  - DOMAIN-SUFFIX,gdpass.com
   - DOMAIN-SUFFIX,gdrc.com
   - DOMAIN-SUFFIX,gdt.qq.com
   - DOMAIN-SUFFIX,gdtimg.com
@@ -89934,6 +89958,10 @@ payload:
   - DOMAIN-SUFFIX,gzctyiptv.cn
   - DOMAIN-SUFFIX,gzjkoa.com
   - DOMAIN-SUFFIX,gzlzfm.com
+  - DOMAIN-SUFFIX,gzmtr.cc
+  - DOMAIN-SUFFIX,gzmtr.cn
+  - DOMAIN-SUFFIX,gzmtr.com
+  - DOMAIN-SUFFIX,gzmtrticket.com
   - DOMAIN-SUFFIX,gztv.com
   - DOMAIN-SUFFIX,gzurl.cn
   - DOMAIN-SUFFIX,gzwanju.com
@@ -91368,6 +91396,7 @@ payload:
   - DOMAIN-SUFFIX,lingkou.xyz
   - DOMAIN-SUFFIX,linglong.space
   - DOMAIN-SUFFIX,linglonglife.com
+  - DOMAIN-SUFFIX,lingnanpass.com
   - DOMAIN-SUFFIX,lingshoujia.com
   - DOMAIN-SUFFIX,lingxigames.com
   - DOMAIN-SUFFIX,lingxing.com
@@ -92801,6 +92830,7 @@ payload:
   - DOMAIN-SUFFIX,shenjing.com
   - DOMAIN-SUFFIX,shenmayouxi.com
   - DOMAIN-SUFFIX,shenzhenair.com
+  - DOMAIN-SUFFIX,shenzhenmc.com
   - DOMAIN-SUFFIX,shenzhentong.com
   - DOMAIN-SUFFIX,sheui.com
   - DOMAIN-SUFFIX,shfft.com
@@ -93105,6 +93135,7 @@ payload:
   - DOMAIN-SUFFIX,szhk.com
   - DOMAIN-SUFFIX,szjlc.cn
   - DOMAIN-SUFFIX,szlcsc.com
+  - DOMAIN-SUFFIX,szmc.net
   - DOMAIN-SUFFIX,sznews.com
   - DOMAIN-SUFFIX,szpgm.com
   - DOMAIN-SUFFIX,szse.cn
@@ -94645,6 +94676,7 @@ payload:
   - DOMAIN-SUFFIX,youzu.com
   - DOMAIN-SUFFIX,yowhale.com
   - DOMAIN-SUFFIX,yoyojie.com
+  - DOMAIN-SUFFIX,yoyoticket.com
   - DOMAIN-SUFFIX,yoyou.com
   - DOMAIN-SUFFIX,ypppt.com
   - DOMAIN-SUFFIX,yqb.com
@@ -100811,6 +100843,7 @@ payload:
   - DOMAIN-SUFFIX,xn--e1aigb.xn--p1ai
   - DOMAIN-SUFFIX,yaklass.ru
   - DOMAIN-SUFFIX,yclients.com
+  - DOMAIN-SUFFIX,yclients.ru
   - DOMAIN-SUFFIX,youla.io
   - DOMAIN-SUFFIX,youla.ru
   - DOMAIN,1l-hit.mail.ru
@@ -101109,6 +101142,7 @@ payload:
   - DOMAIN-SUFFIX,xn--e1aigb.xn--p1ai
   - DOMAIN-SUFFIX,yaklass.ru
   - DOMAIN-SUFFIX,yclients.com
+  - DOMAIN-SUFFIX,yclients.ru
   - DOMAIN-SUFFIX,youla.io
   - DOMAIN-SUFFIX,youla.ru
   - DOMAIN,1l-hit.mail.ru
@@ -102089,6 +102123,7 @@ payload:
   - DOMAIN-SUFFIX,threads.com
   - DOMAIN-SUFFIX,threads.net
   - DOMAIN-SUFFIX,toplayerserver.com
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,viewpointsfromfacebook.com
   - DOMAIN-SUFFIX,wa.me
   - DOMAIN-SUFFIX,web-instagram.net
@@ -102115,6 +102150,14 @@ payload:
   - DOMAIN-SUFFIX,zuckerberg.com
   - DOMAIN-SUFFIX,zuckerberg.net
   - DOMAIN,fbcdn-a.akamaihd.net
+  - DOMAIN-SUFFIX,ai.meta.com
+  - DOMAIN-SUFFIX,aidemos.meta.com
+  - DOMAIN-SUFFIX,llama.com
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,acousticbrainz.org
   - DOMAIN-SUFFIX,bookbrainz.org
   - DOMAIN-SUFFIX,coverartarchive.org

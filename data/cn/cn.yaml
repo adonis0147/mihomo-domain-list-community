@@ -1017,6 +1017,7 @@ payload:
   - +.biz.weibo.com
   - +.bjcathay.com
   - +.bjinfobank.com
+  - +.bjsubway.com
   - +.bjyouth.net
   - +.bkapigw.com
   - +.bkapps.com
@@ -2542,6 +2543,7 @@ payload:
   - +.gcores.com
   - +.gdjdxy.com
   - +.gdliontech.com
+  - +.gdpass.com
   - +.gdrc.com
   - +.gdt.qq.com
   - +.gdtimg.com
@@ -2684,6 +2686,9 @@ payload:
   - +.gzcqs.com
   - +.gzjkoa.com
   - +.gzlzfm.com
+  - +.gzmtr.cc
+  - +.gzmtr.com
+  - +.gzmtrticket.com
   - +.gztv.com
   - +.gzwanju.com
   - +.gzyowin.com
@@ -3851,6 +3856,7 @@ payload:
   - +.lingkou.xyz
   - +.linglong.space
   - +.linglonglife.com
+  - +.lingnanpass.com
   - +.lingshoujia.com
   - +.lingxigames.com
   - +.lingxing.com
@@ -4978,6 +4984,7 @@ payload:
   - +.shenjing.com
   - +.shenmayouxi.com
   - +.shenzhenair.com
+  - +.shenzhenmc.com
   - +.shenzhentong.com
   - +.sheui.com
   - +.shfft.com
@@ -5214,6 +5221,7 @@ payload:
   - +.szhdy.com
   - +.szhk.com
   - +.szlcsc.com
+  - +.szmc.net
   - +.sznews.com
   - +.szpgm.com
   - +.szu.app
@@ -6487,6 +6495,7 @@ payload:
   - +.youzu.com
   - +.yowhale.com
   - +.yoyojie.com
+  - +.yoyoticket.com
   - +.yoyou.com
   - +.ypppt.com
   - +.yqb.com
