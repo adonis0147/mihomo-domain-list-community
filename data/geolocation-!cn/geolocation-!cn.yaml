@@ -16210,6 +16210,7 @@ payload:
   - +.opac-project.eu
   - +.openai.com
   - +.openai.org
+  - +.openaimerge.com
   - +.openamt.com
   - +.openapiplatform.com
   - +.openapiservice.com
@@ -18690,6 +18691,7 @@ payload:
   - +.seaofsolitude.com
   - +.seaporn.org
   - +.search.xxx
+  - +.searchgpt.com
   - +.searchlightpictures.com
   - +.seasidestory.tokyo
   - +.seattlespheres.com
@@ -24698,6 +24700,8 @@ payload:
   - ntppool2.time.nl
   - o.pki.goog
   - o1158394.ingest.us.sentry.io
+  - o207216.ingest.sentry.io
+  - o207216.ingest.us.sentry.io
   - o33249.ingest.sentry.io
   - o33249.ingest.us.sentry.io
   - o4504926511693824.ingest.sentry.io
