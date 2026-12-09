@@ -15791,7 +15791,6 @@ payload:
   - +.ntp.t.ring.gr.jp
   - +.ntp.tohoku.ac.jp
   - +.ntp.tut.ac.jp
-  - +.ntp.ufe.cz
   - +.ntp0.ring.gr.jp
   - +.ntp1.jst.mfeed.ad.jp
   - +.ntp1.plala.or.jp
@@ -17835,6 +17834,8 @@ payload:
   - +.qwant.fr
   - +.qwant.it
   - +.qwapi.com
+  - +.qwen.ai
+  - +.qwenlm.ai
   - +.qysg.cc
   - +.qysg7.buzz
   - +.qysg8.buzz
@@ -20663,7 +20664,6 @@ payload:
   - +.tiltbrush.com
   - +.time-messenger.ru
   - +.time.gov
-  - +.time.nrc.ca
   - +.timefxapp.com
   - +.timelinestoryteller.com
   - +.timerbank.ru
@@ -24676,10 +24676,10 @@ payload:
   - nbbb1bb7.pmhcjk.com
   - new-adv.ozon.ru
   - np-edge.itunes.apple.com
-  - ntp-c.colorado.edu
   - ntp.aliyun.com
   - ntp.tencent.com
   - ntp.time.nl
+  - ntp.ufe.cz
   - ntp0.ntp-servers.net
   - ntp1.aliyun.com
   - ntp1.ntp-servers.net
@@ -24895,6 +24895,7 @@ payload:
   - stats.telega.info
   - stats.vk-portal.net
   - status.alibabacloud.com
+  - stdtime.gov.hk
   - stocks-sparkline-lb.apple.com.akadns.net
   - stocks-sparkline.apple.com
   - store.apple.com.edgekey.net.globalredir.akadns.net
@@ -24929,6 +24930,11 @@ payload:
   - tac.googleapis.com
   - target.vk.com
   - tf-feedback.itunes.apple.com
+  - time.chu.nrc.ca
+  - time.hko.hk
+  - time.nrc.ca
+  - time.smg.gov.mo
+  - time.ufe.cz
   - time.xtracloud.net
   - tj-pod1-smp-device.apple.com
   - tj-pod2-smp-device.apple.com
@@ -24943,10 +24949,6 @@ payload:
   - updates-http.cdn-apple.com
   - updates.cdn-apple.com
   - upp.itunes.apple.com
-  - ut1-time.colorado.edu
-  - utcnist.colorado.edu
-  - utcnist2.colorado.edu
-  - utcnist3.colorado.edu
   - valid.apple.com
   - valid.origin-apple.com.akadns.net
   - visor.sberbank.ru
