@@ -533,6 +533,8 @@ payload:
   - +.activitybyte.com
   - +.acwifi.net
   - +.acwing.com
+  - +.ad-cdn.qingting.fm
+  - +.ad-cdn.qtfm.cn
   - +.ad.api.3g.youku.com
   - +.ad.api.mobile.youku.com
   - +.ad.api.moji.com
@@ -542,7 +544,9 @@ payload:
   - +.ad.m.iqiyi.com
   - +.ad.mi.com
   - +.ad.mobile.youku.com
+  - +.ad.qingting.fm
   - +.ad.qq.com
+  - +.ad.qtfm.cn
   - +.ad.qun.qq.com
   - +.ad.sina.com.cn
   - +.ad.tencentmusic.com
@@ -574,6 +578,8 @@ payload:
   - +.adimg.mobile.sina.cn
   - +.adimg.uve.weibo.com
   - +.adkwai.com
+  - +.adlaunch.qingting.fm
+  - +.adlaunch.qtfm.cn
   - +.admin5.com
   - +.admincdn.com
   - +.admob.xiaomi.com
@@ -5956,6 +5962,7 @@ payload:
   - +.qingstor.com
   - +.qingting.fm
   - +.qingtingai.net
+  - +.qingtingfm.com
   - +.qingtingtrip.com
   - +.qingzhouip.com
   - +.qiniu.com
