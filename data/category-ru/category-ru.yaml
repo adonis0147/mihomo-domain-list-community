@@ -39,6 +39,7 @@ payload:
   - +.ahilesva.info
   - +.alefbank.com
   - +.alfa.me
+  - +.alfabank.sale
   - +.alfabank.st
   - +.algoritmika.org
   - +.alt-ad.mail.ru
@@ -181,6 +182,8 @@ payload:
   - +.eadaily.net
   - +.eadaily.org
   - +.eaptechka.online
+  - +.edna.id
+  - +.edna.io
   - +.edu22.info
   - +.eligens.cl
   - +.eligens.com.br
@@ -386,6 +389,7 @@ payload:
   - +.koshelek.app
   - +.ktalk.host
   - +.ktech.team
+  - +.kvantora.ai
   - +.lenta.com
   - +.lenta.tech
   - +.lexgarant.com
@@ -712,10 +716,12 @@ payload:
   - +.tinkoff.ai
   - +.tinkoffmobile.com
   - +.tips.tips
+  - +.tiwi.pro
   - +.tochka-tech.com
   - +.tochka.com
   - +.tok.media
   - +.tokenator.top
+  - +.tomyo.app
   - +.top-fwz1.mail.ru
   - +.trace-flow.ru
   - +.tracker-api.my.com
@@ -1078,7 +1084,6 @@ payload:
   - mdr.ksn.kaspersky-labs.com
   - metrics.21-school.ru
   - metrika.kontur.ru
-  - mvideo.edna.io
   - new-adv.ozon.ru
   - p00.upd.kaspersky.com
   - p01.upd.kaspersky.com

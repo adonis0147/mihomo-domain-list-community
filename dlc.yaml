@@ -1889,6 +1889,7 @@ payload:
   - DOMAIN-SUFFIX,froogle.com
   - DOMAIN-SUFFIX,fuchsia.dev
   - DOMAIN-SUFFIX,g-tun.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,g.cn
   - DOMAIN-SUFFIX,g.co
   - DOMAIN-SUFFIX,g.dev
@@ -12264,6 +12265,7 @@ payload:
   - DOMAIN-SUFFIX,envatousercontent.com
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,gateway.ai.cloudflare.com
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.google
@@ -12502,6 +12504,7 @@ payload:
   - DOMAIN-SUFFIX,envatousercontent.com
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,gateway.ai.cloudflare.com
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.google
@@ -12793,6 +12796,7 @@ payload:
   - DOMAIN-SUFFIX,gerwin.io
   - DOMAIN-SUFFIX,giga.chat
   - DOMAIN-SUFFIX,gptunnel.ru
+  - DOMAIN-SUFFIX,kvantora.ai
   - DOMAIN-SUFFIX,polza.ai
   - DOMAIN-SUFFIX,robotext.io
   - DOMAIN-SUFFIX,rugpt.io
@@ -13455,6 +13459,7 @@ payload:
   - DOMAIN-SUFFIX,alefbank.com
   - DOMAIN-SUFFIX,alfa.me
   - DOMAIN-SUFFIX,alfabank.ru
+  - DOMAIN-SUFFIX,alfabank.sale
   - DOMAIN-SUFFIX,alfabank.st
   - DOMAIN-SUFFIX,alfadirect.ru
   - DOMAIN-SUFFIX,ankb.ru
@@ -13716,6 +13721,7 @@ payload:
   - DOMAIN-SUFFIX,t-j.ru
   - DOMAIN-SUFFIX,t-ofp.ru
   - DOMAIN-SUFFIX,t-pulse.ru
+  - DOMAIN-SUFFIX,t-static-wv.ru
   - DOMAIN-SUFFIX,t-static.ru
   - DOMAIN-SUFFIX,t-stekovka.ru
   - DOMAIN-SUFFIX,t-tech.dev
@@ -13727,6 +13733,7 @@ payload:
   - DOMAIN-SUFFIX,tagbank.ru
   - DOMAIN-SUFFIX,tatsotsbank.ru
   - DOMAIN-SUFFIX,tb-esim.ru
+  - DOMAIN-SUFFIX,tb.ru
   - DOMAIN-SUFFIX,tbank-online.com
   - DOMAIN-SUFFIX,tbank.ru
   - DOMAIN-SUFFIX,tconf.ru
@@ -18202,6 +18209,7 @@ payload:
   - DOMAIN-SUFFIX,g-ib.us
   - DOMAIN-SUFFIX,g-technology.com
   - DOMAIN-SUFFIX,g-tun.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,g.cn
   - DOMAIN-SUFFIX,g.co
   - DOMAIN-SUFFIX,g.dev
@@ -26432,6 +26440,7 @@ payload:
   - DOMAIN-SUFFIX,sgo41.ru
   - DOMAIN-SUFFIX,sgoedu74.ru
   - DOMAIN-SUFFIX,tak-pravilno.com
+  - DOMAIN-SUFFIX,tomyo.app
   - DOMAIN-SUFFIX,ulyanovsk-sgo-cit73.ru
   - DOMAIN-SUFFIX,allwinnertech.com
   - DOMAIN-SUFFIX,analog.com
@@ -29839,6 +29848,7 @@ payload:
   - DOMAIN-SUFFIX,alefbank.com
   - DOMAIN-SUFFIX,alfa.me
   - DOMAIN-SUFFIX,alfabank.ru
+  - DOMAIN-SUFFIX,alfabank.sale
   - DOMAIN-SUFFIX,alfabank.st
   - DOMAIN-SUFFIX,alfadirect.ru
   - DOMAIN-SUFFIX,ankb.ru
@@ -30365,6 +30375,7 @@ payload:
   - DOMAIN-SUFFIX,t-j.ru
   - DOMAIN-SUFFIX,t-ofp.ru
   - DOMAIN-SUFFIX,t-pulse.ru
+  - DOMAIN-SUFFIX,t-static-wv.ru
   - DOMAIN-SUFFIX,t-static.ru
   - DOMAIN-SUFFIX,t-stekovka.ru
   - DOMAIN-SUFFIX,t-tech.dev
@@ -30377,6 +30388,7 @@ payload:
   - DOMAIN-SUFFIX,tajimabank.co.jp
   - DOMAIN-SUFFIX,tatsotsbank.ru
   - DOMAIN-SUFFIX,tb-esim.ru
+  - DOMAIN-SUFFIX,tb.ru
   - DOMAIN-SUFFIX,tbank-online.com
   - DOMAIN-SUFFIX,tbank.ru
   - DOMAIN-SUFFIX,tconf.ru
@@ -35895,6 +35907,7 @@ payload:
   - DOMAIN,myip.serverplus.tw
   - DOMAIN,myip.telespex.com
   - DOMAIN,myip.valkos.by
+  - DOMAIN,stat.ripe.net
   - DOMAIN,twojeip.wp.pl
   - DOMAIN,v6ip.mail.ru
   - DOMAIN,v6test.ipgg.cn
@@ -46479,6 +46492,7 @@ payload:
   - DOMAIN-SUFFIX,ahilesva.info
   - DOMAIN-SUFFIX,alefbank.com
   - DOMAIN-SUFFIX,alfa.me
+  - DOMAIN-SUFFIX,alfabank.sale
   - DOMAIN-SUFFIX,alfabank.st
   - DOMAIN-SUFFIX,algoritmika.org
   - DOMAIN-SUFFIX,alt-ad.mail.ru
@@ -46621,6 +46635,8 @@ payload:
   - DOMAIN-SUFFIX,eadaily.net
   - DOMAIN-SUFFIX,eadaily.org
   - DOMAIN-SUFFIX,eaptechka.online
+  - DOMAIN-SUFFIX,edna.id
+  - DOMAIN-SUFFIX,edna.io
   - DOMAIN-SUFFIX,edu22.info
   - DOMAIN-SUFFIX,eligens.cl
   - DOMAIN-SUFFIX,eligens.com.br
@@ -46826,6 +46842,7 @@ payload:
   - DOMAIN-SUFFIX,koshelek.app
   - DOMAIN-SUFFIX,ktalk.host
   - DOMAIN-SUFFIX,ktech.team
+  - DOMAIN-SUFFIX,kvantora.ai
   - DOMAIN-SUFFIX,lenta.com
   - DOMAIN-SUFFIX,lenta.tech
   - DOMAIN-SUFFIX,lexgarant.com
@@ -47152,10 +47169,12 @@ payload:
   - DOMAIN-SUFFIX,tinkoff.ai
   - DOMAIN-SUFFIX,tinkoffmobile.com
   - DOMAIN-SUFFIX,tips.tips
+  - DOMAIN-SUFFIX,tiwi.pro
   - DOMAIN-SUFFIX,tochka-tech.com
   - DOMAIN-SUFFIX,tochka.com
   - DOMAIN-SUFFIX,tok.media
   - DOMAIN-SUFFIX,tokenator.top
+  - DOMAIN-SUFFIX,tomyo.app
   - DOMAIN-SUFFIX,top-fwz1.mail.ru
   - DOMAIN-SUFFIX,trace-flow.ru
   - DOMAIN-SUFFIX,tracker-api.my.com
@@ -47518,7 +47537,6 @@ payload:
   - DOMAIN,mdr.ksn.kaspersky-labs.com
   - DOMAIN,metrics.21-school.ru
   - DOMAIN,metrika.kontur.ru
-  - DOMAIN,mvideo.edna.io
   - DOMAIN,new-adv.ozon.ru
   - DOMAIN,p00.upd.kaspersky.com
   - DOMAIN,p01.upd.kaspersky.com
@@ -62741,6 +62759,7 @@ payload:
   - DOMAIN-SUFFIX,alexanderstreet.com
   - DOMAIN-SUFFIX,alfa.me
   - DOMAIN-SUFFIX,alfabank.ru
+  - DOMAIN-SUFFIX,alfabank.sale
   - DOMAIN-SUFFIX,alfabank.st
   - DOMAIN-SUFFIX,alfadirect.ru
   - DOMAIN-SUFFIX,alfera.com.hk
@@ -70462,6 +70481,7 @@ payload:
   - DOMAIN-SUFFIX,g-tun.com
   - DOMAIN-SUFFIX,g-tvapp.com
   - DOMAIN-SUFFIX,g-xxxhub.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,g.cn
   - DOMAIN-SUFFIX,g.co
   - DOMAIN-SUFFIX,g.dev
@@ -81657,6 +81677,7 @@ payload:
   - DOMAIN-SUFFIX,t-ofp.ru
   - DOMAIN-SUFFIX,t-pulse.ru
   - DOMAIN-SUFFIX,t-splines.com
+  - DOMAIN-SUFFIX,t-static-wv.ru
   - DOMAIN-SUFFIX,t-static.ru
   - DOMAIN-SUFFIX,t-stekovka.ru
   - DOMAIN-SUFFIX,t-tech.dev
@@ -81742,6 +81763,7 @@ payload:
   - DOMAIN-SUFFIX,taylorfrancis.com
   - DOMAIN-SUFFIX,tb-esim.ru
   - DOMAIN-SUFFIX,tb.pro
+  - DOMAIN-SUFFIX,tb.ru
   - DOMAIN-SUFFIX,tbank-online.com
   - DOMAIN-SUFFIX,tbank.ru
   - DOMAIN-SUFFIX,tbib.org
@@ -95808,6 +95830,7 @@ payload:
   - DOMAIN-SUFFIX,froogle.com
   - DOMAIN-SUFFIX,fuchsia.dev
   - DOMAIN-SUFFIX,g-tun.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,g.cn
   - DOMAIN-SUFFIX,g.co
   - DOMAIN-SUFFIX,g.dev
@@ -96588,6 +96611,7 @@ payload:
   - DOMAIN-SUFFIX,deepmind.google
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.google
   - DOMAIN-SUFFIX,gemini.google.com
@@ -96645,6 +96669,7 @@ payload:
   - DOMAIN-SUFFIX,deepmind.google
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.google
   - DOMAIN-SUFFIX,gemini.google.com
@@ -109184,6 +109209,7 @@ payload:
   - DOMAIN-SUFFIX,t-j.ru
   - DOMAIN-SUFFIX,t-ofp.ru
   - DOMAIN-SUFFIX,t-pulse.ru
+  - DOMAIN-SUFFIX,t-static-wv.ru
   - DOMAIN-SUFFIX,t-static.ru
   - DOMAIN-SUFFIX,t-stekovka.ru
   - DOMAIN-SUFFIX,t-tech.dev
@@ -109193,6 +109219,7 @@ payload:
   - DOMAIN-SUFFIX,t-tolk.ru
   - DOMAIN-SUFFIX,t.finance
   - DOMAIN-SUFFIX,tb-esim.ru
+  - DOMAIN-SUFFIX,tb.ru
   - DOMAIN-SUFFIX,tbank-online.com
   - DOMAIN-SUFFIX,tbank.ru
   - DOMAIN-SUFFIX,tconf.ru
