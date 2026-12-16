@@ -12333,6 +12333,7 @@ payload:
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openart.ai
   - DOMAIN-SUFFIX,openclaw.ai
@@ -12358,6 +12359,7 @@ payload:
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,syntx.ai
+  - DOMAIN-SUFFIX,tabbit.ai
   - DOMAIN-SUFFIX,talkai.info
   - DOMAIN-SUFFIX,tapnow.ai
   - DOMAIN-SUFFIX,themeforest.net
@@ -12573,6 +12575,7 @@ payload:
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openart.ai
   - DOMAIN-SUFFIX,openclaw.ai
@@ -12598,6 +12601,7 @@ payload:
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,syntx.ai
+  - DOMAIN-SUFFIX,tabbit.ai
   - DOMAIN-SUFFIX,talkai.info
   - DOMAIN-SUFFIX,tapnow.ai
   - DOMAIN-SUFFIX,themeforest.net
@@ -12665,6 +12669,7 @@ payload:
   - DOMAIN-SUFFIX,antaq.com
   - DOMAIN-SUFFIX,aorizon.cn
   - DOMAIN-SUFFIX,api-building.fun
+  - DOMAIN-SUFFIX,appmiaoda.com
   - DOMAIN-SUFFIX,askdiandian.com
   - DOMAIN-SUFFIX,baichuan-ai.com
   - DOMAIN-SUFFIX,bigmodel.cn
@@ -12763,6 +12768,7 @@ payload:
   - DOMAIN-SUFFIX,shunjing.xin
   - DOMAIN-SUFFIX,skillhub.cn
   - DOMAIN-SUFFIX,sleeplesshorizon.cn
+  - DOMAIN-SUFFIX,tabbit.com
   - DOMAIN-SUFFIX,tapnow.top
   - DOMAIN-SUFFIX,tcwqqdy.guru
   - DOMAIN-SUFFIX,tiangong.cn
@@ -24463,6 +24469,7 @@ payload:
   - DOMAIN-SUFFIX,linglong.space
   - DOMAIN-SUFFIX,linyaps.org.cn
   - DOMAIN-SUFFIX,mindspore.cn
+  - DOMAIN-SUFFIX,moark.com
   - DOMAIN-SUFFIX,mysxl.cn
   - DOMAIN-SUFFIX,nnthink.com
   - DOMAIN-SUFFIX,oend.net
@@ -35808,6 +35815,7 @@ payload:
   - DOMAIN,2ip.kamensky-lab.ru
   - DOMAIN,2ip.telecom24.link
   - DOMAIN,am.i.mullvad.net
+  - DOMAIN,api.beacondb.net
   - DOMAIN,check.torproject.org
   - DOMAIN,checkip.amazonaws.com
   - DOMAIN,checkip.dns.he.net
@@ -51850,6 +51858,7 @@ payload:
   - DOMAIN-SUFFIX,applogcdn.com
   - DOMAIN-SUFFIX,applysquare.com
   - DOMAIN-SUFFIX,applysquare.net
+  - DOMAIN-SUFFIX,appmiaoda.com
   - DOMAIN-SUFFIX,appracle.com
   - DOMAIN-SUFFIX,appsimg.com
   - DOMAIN-SUFFIX,appvipshop.com
@@ -55263,6 +55272,7 @@ payload:
   - DOMAIN-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org
   - DOMAIN-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org
   - DOMAIN-SUFFIX,mndqlib.net
+  - DOMAIN-SUFFIX,moark.com
   - DOMAIN-SUFFIX,mob.com
   - DOMAIN-SUFFIX,mobads-logs.baidu.com
   - DOMAIN-SUFFIX,mobads-pre-config.cdn.bcebos.com
@@ -56331,6 +56341,7 @@ payload:
   - DOMAIN-SUFFIX,t1y5.com
   - DOMAIN-SUFFIX,t8tms.com
   - DOMAIN-SUFFIX,t9tms.com
+  - DOMAIN-SUFFIX,tabbit.com
   - DOMAIN-SUFFIX,tacool.com
   - DOMAIN-SUFFIX,tadu.com
   - DOMAIN-SUFFIX,taichuan.com
@@ -77740,6 +77751,7 @@ payload:
   - DOMAIN-SUFFIX,opac-project.eu
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openamt.com
   - DOMAIN-SUFFIX,openapiplatform.com
@@ -81706,6 +81718,7 @@ payload:
   - DOMAIN-SUFFIX,t.me
   - DOMAIN-SUFFIX,t2.ru
   - DOMAIN-SUFFIX,t66y.com
+  - DOMAIN-SUFFIX,tabbit.ai
   - DOMAIN-SUFFIX,taboola.com
   - DOMAIN-SUFFIX,tabooporn.tv
   - DOMAIN-SUFFIX,tabooporns.com
@@ -87589,6 +87602,7 @@ payload:
   - DOMAIN-SUFFIX,applogcdn.com
   - DOMAIN-SUFFIX,applysquare.com
   - DOMAIN-SUFFIX,applysquare.net
+  - DOMAIN-SUFFIX,appmiaoda.com
   - DOMAIN-SUFFIX,appracle.com
   - DOMAIN-SUFFIX,appsimg.com
   - DOMAIN-SUFFIX,appvipshop.com
@@ -91936,6 +91950,7 @@ payload:
   - DOMAIN-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org
   - DOMAIN-SUFFIX,mndqlib.net
   - DOMAIN-SUFFIX,mnw.cn
+  - DOMAIN-SUFFIX,moark.com
   - DOMAIN-SUFFIX,mob.com
   - DOMAIN-SUFFIX,mobads-logs.baidu.com
   - DOMAIN-SUFFIX,mobads-pre-config.cdn.bcebos.com
@@ -93322,6 +93337,7 @@ payload:
   - DOMAIN-SUFFIX,t3go.cn
   - DOMAIN-SUFFIX,t8tms.com
   - DOMAIN-SUFFIX,t9tms.com
+  - DOMAIN-SUFFIX,tabbit.com
   - DOMAIN-SUFFIX,tacool.com
   - DOMAIN-SUFFIX,tadu.com
   - DOMAIN-SUFFIX,tai3.cn
@@ -95339,6 +95355,7 @@ payload:
   - DOMAIN-SUFFIX,gitee.com
   - DOMAIN-SUFFIX,gitee.io
   - DOMAIN-SUFFIX,giteeusercontent.com
+  - DOMAIN-SUFFIX,moark.com
   - DOMAIN-SUFFIX,atom.io
   - DOMAIN-SUFFIX,cafe.github.com
   - DOMAIN-SUFFIX,collector.github.com
@@ -105064,6 +105081,7 @@ payload:
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,sora.com
@@ -105208,6 +105226,7 @@ payload:
   - DOMAIN-SUFFIX,gitee.com
   - DOMAIN-SUFFIX,gitee.io
   - DOMAIN-SUFFIX,giteeusercontent.com
+  - DOMAIN-SUFFIX,moark.com
   - DOMAIN-SUFFIX,oschina.net
   - DOMAIN-SUFFIX,oskelly.co
   - DOMAIN-SUFFIX,oskelly.ru
