@@ -2505,6 +2505,7 @@ payload:
   - +.doubleclick-cn.net
   - +.doubleclick.cn
   - +.doubleclick.com
+  - +.doubleclick.ne.jp
   - +.doubleclick.net
   - +.douwriteright.com
   - +.download.windowsupdate.com
@@ -6523,6 +6524,7 @@ payload:
   - +.timelinestoryteller.com
   - +.timeweb.cloud
   - +.timeweb.com
+  - +.timeweb.org
   - +.timeweb.tech
   - +.timewebcloud.kz
   - +.tinkerboxapp.com
@@ -6585,6 +6587,9 @@ payload:
   - +.tvappstore.net
   - +.tvoyodbo.online
   - +.tvpromise.com
+  - +.tw1.ru
+  - +.tw1.su
+  - +.twc1.net
   - +.twcstorage.ru
   - +.tweakadmin.com
   - +.tweakfilms.com
@@ -6926,6 +6931,7 @@ payload:
   - +.webpass.net
   - +.webpkgcache.com
   - +.webrtc.org
+  - +.webtm.ru
   - +.webtoons.com
   - +.webtoonscorp.com
   - +.webvisor.com
@@ -7393,6 +7399,7 @@ payload:
   - +.yourvserver.net
   - +.youtu.be
   - +.youtube
+  - +.youtube-3rd-party.com
   - +.youtube-nocookie.com
   - +.youtube.ae
   - +.youtube.al
