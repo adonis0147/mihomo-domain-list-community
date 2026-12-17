@@ -4520,6 +4520,7 @@ payload:
   - DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
   - DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
   - DOMAIN,amp-api-edge.apps.apple.com
+  - DOMAIN,amp-api-edge.media.apple.com
   - DOMAIN,amp-api-edge.music.apple.com
   - DOMAIN,amp-api-search-edge.apps.apple.com
   - DOMAIN,amp-api-updates.apps.apple.com
@@ -4697,6 +4698,7 @@ payload:
   - DOMAIN,s3.mzstatic.com
   - DOMAIN,s4.mzstatic.com
   - DOMAIN,s5.mzstatic.com
+  - DOMAIN,sandbox.itunes.apple.com
   - DOMAIN,se-edge.itunes.apple.com
   - DOMAIN,se2.itunes.apple.com
   - DOMAIN,search.itunes.apple.com
@@ -4819,6 +4821,7 @@ payload:
   - DOMAIN-SUFFIX,music.apple.com
   - DOMAIN-SUFFIX,musickit.net
   - DOMAIN-SUFFIX,wwwapplemusic.com
+  - DOMAIN,amp-api-edge.media.apple.com
   - DOMAIN,amp-api-edge.music.apple.com
   - DOMAIN,amp-api.music.apple.com
   - DOMAIN,js-cdn.music.apple.com
@@ -22708,6 +22711,7 @@ payload:
   - DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
   - DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
   - DOMAIN,amp-api-edge.apps.apple.com
+  - DOMAIN,amp-api-edge.media.apple.com
   - DOMAIN,amp-api-edge.music.apple.com
   - DOMAIN,amp-api-search-edge.apps.apple.com
   - DOMAIN,amp-api-updates.apps.apple.com
@@ -23179,6 +23183,7 @@ payload:
   - DOMAIN,sa78gs.wpc.edgecastcdn.net
   - DOMAIN,safebrowsing-cache.google.com
   - DOMAIN,safebrowsing.googleapis.com
+  - DOMAIN,sandbox.itunes.apple.com
   - DOMAIN,sdx.microsoft.com
   - DOMAIN,se-edge.itunes.apple.com
   - DOMAIN,se2.itunes.apple.com
@@ -28556,6 +28561,7 @@ payload:
   - DOMAIN,alibaba.cdn.steampipe.steamcontent.com
   - DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
   - DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
+  - DOMAIN,amp-api-edge.media.apple.com
   - DOMAIN,amp-api-edge.music.apple.com
   - DOMAIN,amp-api.music.apple.com
   - DOMAIN,amp-api.podcasts.apple.com
@@ -28749,6 +28755,7 @@ payload:
   - DOMAIN,roovza.inapps.appsflyersdk.com
   - DOMAIN,roovza.launches.appsflyersdk.com
   - DOMAIN,roovza.skadsdk.appsflyersdk.com
+  - DOMAIN,sandbox.itunes.apple.com
   - DOMAIN,scc-hamivideo.cdn.hinet.net
   - DOMAIN,scc.ott.hinet.net
   - DOMAIN,se-edge.itunes.apple.com
@@ -85827,6 +85834,7 @@ payload:
   - DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
   - DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
   - DOMAIN,amp-api-edge.apps.apple.com
+  - DOMAIN,amp-api-edge.media.apple.com
   - DOMAIN,amp-api-edge.music.apple.com
   - DOMAIN,amp-api-search-edge.apps.apple.com
   - DOMAIN,amp-api-updates.apps.apple.com
@@ -86397,6 +86405,7 @@ payload:
   - DOMAIN,sa78gs.wpc.edgecastcdn.net
   - DOMAIN,safebrowsing-cache.google.com
   - DOMAIN,safebrowsing.googleapis.com
+  - DOMAIN,sandbox.itunes.apple.com
   - DOMAIN,sdx.microsoft.com
   - DOMAIN,se-edge.itunes.apple.com
   - DOMAIN,se2.itunes.apple.com
@@ -99368,6 +99377,7 @@ payload:
   - DOMAIN,play.itunes.apple.com
   - DOMAIN,podcasts.itunes.apple.com
   - DOMAIN,radio.itunes.apple.com
+  - DOMAIN,sandbox.itunes.apple.com
   - DOMAIN,se-edge.itunes.apple.com
   - DOMAIN,se2.itunes.apple.com
   - DOMAIN,search.itunes.apple.com

@@ -1885,6 +1885,7 @@ payload:
   - alibaba.cdn.steampipe.steamcontent.com
   - amp-api-edge-lb-cn.itunes-apple.com.akadns.net
   - amp-api-edge-lb.itunes-apple.com.akadns.net
+  - amp-api-edge.media.apple.com
   - amp-api-edge.music.apple.com
   - amp-api.music.apple.com
   - amp-api.podcasts.apple.com
@@ -2078,6 +2079,7 @@ payload:
   - roovza.inapps.appsflyersdk.com
   - roovza.launches.appsflyersdk.com
   - roovza.skadsdk.appsflyersdk.com
+  - sandbox.itunes.apple.com
   - scc-hamivideo.cdn.hinet.net
   - scc.ott.hinet.net
   - se-edge.itunes.apple.com
