@@ -12298,6 +12298,7 @@ payload:
   - DOMAIN-SUFFIX,jules.google.com
   - DOMAIN-SUFFIX,kimi.ai
   - DOMAIN-SUFFIX,kiro.dev
+  - DOMAIN-SUFFIX,kling.ai
   - DOMAIN-SUFFIX,labs.google
   - DOMAIN-SUFFIX,labs.google.com
   - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
@@ -12548,6 +12549,7 @@ payload:
   - DOMAIN-SUFFIX,jules.google.com
   - DOMAIN-SUFFIX,kimi.ai
   - DOMAIN-SUFFIX,kiro.dev
+  - DOMAIN-SUFFIX,kling.ai
   - DOMAIN-SUFFIX,labs.google
   - DOMAIN-SUFFIX,labs.google.com
   - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
@@ -12737,6 +12739,7 @@ payload:
   - DOMAIN-SUFFIX,happyhorse.cn
   - DOMAIN-SUFFIX,happyshrimp.cn
   - DOMAIN-SUFFIX,hi-butterfly.cn
+  - DOMAIN-SUFFIX,hivoice.cn
   - DOMAIN-SUFFIX,hunyuan.tencent.com
   - DOMAIN-SUFFIX,instreet.com
   - DOMAIN-SUFFIX,kakaxing.com
@@ -12751,6 +12754,7 @@ payload:
   - DOMAIN-SUFFIX,maoxiangai.com
   - DOMAIN-SUFFIX,marscode.cn
   - DOMAIN-SUFFIX,marscode.com.cn
+  - DOMAIN-SUFFIX,marvis.qq.com
   - DOMAIN-SUFFIX,mcbaas.work
   - DOMAIN-SUFFIX,mcdemo.show
   - DOMAIN-SUFFIX,mchost.guru
@@ -12761,6 +12765,8 @@ payload:
   - DOMAIN-SUFFIX,miaibox.com
   - DOMAIN-SUFFIX,miaoda.cn
   - DOMAIN-SUFFIX,miaoyanai.com
+  - DOMAIN-SUFFIX,mimo.mi.com
+  - DOMAIN-SUFFIX,mimo.xiaomi.com
   - DOMAIN-SUFFIX,minimaxi.com
   - DOMAIN-SUFFIX,moonshot.cn
   - DOMAIN-SUFFIX,myparallelstory.com
@@ -12787,6 +12793,7 @@ payload:
   - DOMAIN-SUFFIX,shunjing.xin
   - DOMAIN-SUFFIX,skillhub.cn
   - DOMAIN-SUFFIX,sleeplesshorizon.cn
+  - DOMAIN-SUFFIX,stepfun.com
   - DOMAIN-SUFFIX,tabbit.com
   - DOMAIN-SUFFIX,tapnow.top
   - DOMAIN-SUFFIX,tcwqqdy.guru
@@ -12796,6 +12803,8 @@ payload:
   - DOMAIN-SUFFIX,trae.cn
   - DOMAIN-SUFFIX,trae.com.cn
   - DOMAIN-SUFFIX,trae.guru
+  - DOMAIN-SUFFIX,unisound.com
+  - DOMAIN-SUFFIX,wenxin.baidu.com
   - DOMAIN-SUFFIX,workbuddy.cn
   - DOMAIN-SUFFIX,workbuddy.host
   - DOMAIN-SUFFIX,xiaoaiassist.com
@@ -12804,10 +12813,10 @@ payload:
   - DOMAIN-SUFFIX,xiezuocat.com
   - DOMAIN-SUFFIX,xinghuo.xfyun.cn
   - DOMAIN-SUFFIX,xingyeai.com
-  - DOMAIN-SUFFIX,yiyan.baidu.com
   - DOMAIN-SUFFIX,yoma.cn
   - DOMAIN-SUFFIX,yuanbao.tencent.com
   - DOMAIN-SUFFIX,yuanqi.tencent.com
+  - DOMAIN-SUFFIX,yunzhisheng.cn
   - DOMAIN-SUFFIX,yzsgo.com
   - DOMAIN-SUFFIX,z.ai
   - DOMAIN-SUFFIX,zhiexa.com
@@ -16324,6 +16333,8 @@ payload:
   - DOMAIN-SUFFIX,baterias-hp.com
   - DOMAIN-SUFFIX,bazel.build
   - DOMAIN-SUFFIX,bdn.dev
+  - DOMAIN-SUFFIX,beastgames.com
+  - DOMAIN-SUFFIX,beastphilanthropy.org
   - DOMAIN-SUFFIX,beatbd.com
   - DOMAIN-SUFFIX,beatbydre2013.com
   - DOMAIN-SUFFIX,beatbydreheadphonesonsale.com
@@ -18099,6 +18110,7 @@ payload:
   - DOMAIN-SUFFIX,feacbooke.com
   - DOMAIN-SUFFIX,feacebook.com
   - DOMAIN-SUFFIX,feanonlinear.com
+  - DOMAIN-SUFFIX,feastables.com
   - DOMAIN-SUFFIX,featurecam.com
   - DOMAIN-SUFFIX,fecbbok.com
   - DOMAIN-SUFFIX,fecbooc.com
@@ -19856,6 +19868,7 @@ payload:
   - DOMAIN-SUFFIX,lrfdsoftware.com
   - DOMAIN-SUFFIX,ls-apple.com.akadns.net
   - DOMAIN-SUFFIX,luckysrv.de
+  - DOMAIN-SUFFIX,lunchly.com
   - DOMAIN-SUFFIX,lunchwithpype.com
   - DOMAIN-SUFFIX,lvcampaign.com
   - DOMAIN-SUFFIX,lync.cn
@@ -20349,6 +20362,9 @@ payload:
   - DOMAIN-SUFFIX,mpnevolution.com
   - DOMAIN-SUFFIX,mr-apple.com.tw
   - DOMAIN-SUFFIX,mradx.net
+  - DOMAIN-SUFFIX,mrbeast.store
+  - DOMAIN-SUFFIX,mrbeastburger.com
+  - DOMAIN-SUFFIX,mrbeastjobs.com
   - DOMAIN-SUFFIX,mrgcdn.ru
   - DOMAIN-SUFFIX,ms-studiosmedia.com
   - DOMAIN-SUFFIX,ms.dzen.ru
@@ -21587,6 +21603,7 @@ payload:
   - DOMAIN-SUFFIX,theintelstore.com
   - DOMAIN-SUFFIX,theinventionworks.com
   - DOMAIN-SUFFIX,theinventionworks.net
+  - DOMAIN-SUFFIX,themostdangerousgames.com
   - DOMAIN-SUFFIX,thequestion.ru
   - DOMAIN-SUFFIX,thinkboxsoftware.com
   - DOMAIN-SUFFIX,thinkdifferent.us
@@ -56950,6 +56967,7 @@ payload:
   - DOMAIN-SUFFIX,stdaily.com
   - DOMAIN-SUFFIX,steam302.xyz
   - DOMAIN-SUFFIX,steampp.net
+  - DOMAIN-SUFFIX,stepfun.com
   - DOMAIN-SUFFIX,stkfanli.com
   - DOMAIN-SUFFIX,sto-express.com
   - DOMAIN-SUFFIX,stockstar.com
@@ -57484,6 +57502,7 @@ payload:
   - DOMAIN-SUFFIX,unisdigital.com
   - DOMAIN-SUFFIX,unisemicon.com
   - DOMAIN-SUFFIX,unisoc.com
+  - DOMAIN-SUFFIX,unisound.com
   - DOMAIN-SUFFIX,unispc.com
   - DOMAIN-SUFFIX,uniswdc.com
   - DOMAIN-SUFFIX,unityads.unity.cn
@@ -65217,7 +65236,9 @@ payload:
   - DOMAIN-SUFFIX,bdsmtubexxx.com
   - DOMAIN-SUFFIX,bdsmtv.cc
   - DOMAIN-SUFFIX,beascoremodel.com
+  - DOMAIN-SUFFIX,beastgames.com
   - DOMAIN-SUFFIX,beastiegals.com
+  - DOMAIN-SUFFIX,beastphilanthropy.org
   - DOMAIN-SUFFIX,beastysexlinks.com
   - DOMAIN-SUFFIX,beastythumbs.com
   - DOMAIN-SUFFIX,beatbd.com
@@ -70413,6 +70434,7 @@ payload:
   - DOMAIN-SUFFIX,feacbooke.com
   - DOMAIN-SUFFIX,feacebook.com
   - DOMAIN-SUFFIX,feanonlinear.com
+  - DOMAIN-SUFFIX,feastables.com
   - DOMAIN-SUFFIX,featurecam.com
   - DOMAIN-SUFFIX,fecbbok.com
   - DOMAIN-SUFFIX,fecbooc.com
@@ -74934,6 +74956,7 @@ payload:
   - DOMAIN-SUFFIX,kktv.com.tw
   - DOMAIN-SUFFIX,kktv.me
   - DOMAIN-SUFFIX,klik.me
+  - DOMAIN-SUFFIX,kling.ai
   - DOMAIN-SUFFIX,kmdhyy.com
   - DOMAIN-SUFFIX,kmeleonbrowser.org
   - DOMAIN-SUFFIX,kmff17.com
@@ -75466,6 +75489,7 @@ payload:
   - DOMAIN-SUFFIX,lucasfilm.com
   - DOMAIN-SUFFIX,luckysrv.de
   - DOMAIN-SUFFIX,lululu.one
+  - DOMAIN-SUFFIX,lunchly.com
   - DOMAIN-SUFFIX,lunchwithpype.com
   - DOMAIN-SUFFIX,luoli.info
   - DOMAIN-SUFFIX,luotihg-tv.buzz
@@ -76933,6 +76957,9 @@ payload:
   - DOMAIN-SUFFIX,mradx.net
   - DOMAIN-SUFFIX,mray.club
   - DOMAIN-SUFFIX,mrbdsm.com
+  - DOMAIN-SUFFIX,mrbeast.store
+  - DOMAIN-SUFFIX,mrbeastburger.com
+  - DOMAIN-SUFFIX,mrbeastjobs.com
   - DOMAIN-SUFFIX,mrchewsasianbeaver.com
   - DOMAIN-SUFFIX,mrcong.com
   - DOMAIN-SUFFIX,mrdeepfakes.com
@@ -82713,6 +82740,7 @@ payload:
   - DOMAIN-SUFFIX,themercury.com.au
   - DOMAIN-SUFFIX,themessengeradelaide.com.au
   - DOMAIN-SUFFIX,themilfmovies.com
+  - DOMAIN-SUFFIX,themostdangerousgames.com
   - DOMAIN-SUFFIX,themoviedb.org
   - DOMAIN-SUFFIX,thenationalpulse.com
   - DOMAIN-SUFFIX,thenewgirlspooping.com
@@ -90993,6 +91021,7 @@ payload:
   - DOMAIN-SUFFIX,hitevision-solutions.com
   - DOMAIN-SUFFIX,hitv.com
   - DOMAIN-SUFFIX,hiu58.cn
+  - DOMAIN-SUFFIX,hivoice.cn
   - DOMAIN-SUFFIX,hiyd.com
   - DOMAIN-SUFFIX,hjapi.com
   - DOMAIN-SUFFIX,hjfile.cn
@@ -93939,6 +93968,7 @@ payload:
   - DOMAIN-SUFFIX,stdaily.com
   - DOMAIN-SUFFIX,steam302.xyz
   - DOMAIN-SUFFIX,steampp.net
+  - DOMAIN-SUFFIX,stepfun.com
   - DOMAIN-SUFFIX,stkfanli.com
   - DOMAIN-SUFFIX,sto-express.cn
   - DOMAIN-SUFFIX,sto-express.com
@@ -94620,6 +94650,7 @@ payload:
   - DOMAIN-SUFFIX,unisdigital.com
   - DOMAIN-SUFFIX,unisemicon.com
   - DOMAIN-SUFFIX,unisoc.com
+  - DOMAIN-SUFFIX,unisound.com
   - DOMAIN-SUFFIX,unispc.com
   - DOMAIN-SUFFIX,uniswdc.com
   - DOMAIN-SUFFIX,unity.cn
@@ -95647,6 +95678,7 @@ payload:
   - DOMAIN-SUFFIX,yunxinfw.com
   - DOMAIN-SUFFIX,yunxiu.com
   - DOMAIN-SUFFIX,yunzhijia.com
+  - DOMAIN-SUFFIX,yunzhisheng.cn
   - DOMAIN-SUFFIX,yunzhuxue.com
   - DOMAIN-SUFFIX,yupao.com
   - DOMAIN-SUFFIX,yupaowang.com
@@ -104544,6 +104576,14 @@ payload:
   - DOMAIN,incoming.telemetry.mozilla.org
   - DOMAIN,mozilla-ohttp.fastly-edge.com
   - DOMAIN,mozilla.map.fastly.net
+  - DOMAIN-SUFFIX,beastgames.com
+  - DOMAIN-SUFFIX,beastphilanthropy.org
+  - DOMAIN-SUFFIX,feastables.com
+  - DOMAIN-SUFFIX,lunchly.com
+  - DOMAIN-SUFFIX,mrbeast.store
+  - DOMAIN-SUFFIX,mrbeastburger.com
+  - DOMAIN-SUFFIX,mrbeastjobs.com
+  - DOMAIN-SUFFIX,themostdangerousgames.com
   - DOMAIN-SUFFIX,msi.cn
   - DOMAIN-SUFFIX,msi.com
   - DOMAIN-SUFFIX,browser.events.data.msn.cn
@@ -114477,6 +114517,8 @@ payload:
   - DOMAIN-SUFFIX,youpin.com.cn
   - DOMAIN-SUFFIX,zmifi.com
   - DOMAIN-SUFFIX,miaibox.com
+  - DOMAIN-SUFFIX,mimo.mi.com
+  - DOMAIN-SUFFIX,mimo.xiaomi.com
   - DOMAIN-SUFFIX,xiaoaiassist.com
   - DOMAIN-SUFFIX,xiaomimimo.com
   - DOMAIN-SUFFIX,account.xiaomi.com
