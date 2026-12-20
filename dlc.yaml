@@ -26847,6 +26847,7 @@ payload:
   - DOMAIN-SUFFIX,applemusicfestival.com
   - DOMAIN-SUFFIX,applepodcasts.com
   - DOMAIN-SUFFIX,appmedia.jp
+  - DOMAIN-SUFFIX,arcane.com
   - DOMAIN-SUFFIX,archiveofourown.com
   - DOMAIN-SUFFIX,archiveofourown.net
   - DOMAIN-SUFFIX,archiveofourown.org
@@ -26870,6 +26871,7 @@ payload:
   - DOMAIN-SUFFIX,bamgrid.com
   - DOMAIN-SUFFIX,bamtech.net
   - DOMAIN-SUFFIX,bandcamp.com
+  - DOMAIN-SUFFIX,bandletale.com
   - DOMAIN-SUFFIX,bang-dream.com
   - DOMAIN-SUFFIX,bangumi.tv
   - DOMAIN-SUFFIX,battle.net
@@ -26982,6 +26984,7 @@ payload:
   - DOMAIN-SUFFIX,comic-growl.com
   - DOMAIN-SUFFIX,comicbushi-web.com
   - DOMAIN-SUFFIX,commandandconquer.com
+  - DOMAIN-SUFFIX,competetft.com
   - DOMAIN-SUFFIX,conquerwithcharacter.com
   - DOMAIN-SUFFIX,content-ause1-ur-discovery1.uplynk.com
   - DOMAIN-SUFFIX,convrgencegame.com
@@ -27208,6 +27211,7 @@ payload:
   - DOMAIN-SUFFIX,elpionero.es
   - DOMAIN-SUFFIX,embark-studios.com
   - DOMAIN-SUFFIX,embark.games
+  - DOMAIN-SUFFIX,emea-competitiveops.com
   - DOMAIN-SUFFIX,enlisted.net
   - DOMAIN-SUFFIX,epicgames.com
   - DOMAIN-SUFFIX,epicgames.dev
@@ -27396,6 +27400,7 @@ payload:
   - DOMAIN-SUFFIX,heaven-burns-red.com
   - DOMAIN-SUFFIX,heroesofdragonage.com
   - DOMAIN-SUFFIX,heroesofthestorm.com
+  - DOMAIN-SUFFIX,hextechmayhem.com
   - DOMAIN-SUFFIX,hibiki-cast.jp
   - DOMAIN-SUFFIX,hidive.com
   - DOMAIN-SUFFIX,highmoonstudios.com
@@ -27890,6 +27895,8 @@ payload:
   - DOMAIN-SUFFIX,playnintendo.com
   - DOMAIN-SUFFIX,playoverwatch.com
   - DOMAIN-SUFFIX,playparagon.com
+  - DOMAIN-SUFFIX,playriftbound.com
+  - DOMAIN-SUFFIX,playruneterra.com
   - DOMAIN-SUFFIX,playshow.io
   - DOMAIN-SUFFIX,playshowtv.com
   - DOMAIN-SUFFIX,playstation
@@ -27977,6 +27984,7 @@ payload:
   - DOMAIN-SUFFIX,rbxinfra.net
   - DOMAIN-SUFFIX,rbxlabs.com
   - DOMAIN-SUFFIX,rbxtrk.com
+  - DOMAIN-SUFFIX,rdatasrv.net
   - DOMAIN-SUFFIX,reachthefinals.com
   - DOMAIN-SUFFIX,realityscan.com
   - DOMAIN-SUFFIX,realsound.jp
@@ -27991,20 +27999,27 @@ payload:
   - DOMAIN-SUFFIX,restream.ru
   - DOMAIN-SUFFIX,revuestarlight.com
   - DOMAIN-SUFFIX,rewrite-anime.tv
+  - DOMAIN-SUFFIX,rgmerch.io
   - DOMAIN-SUFFIX,rgpub.io
   - DOMAIN-SUFFIX,riot-games.com
+  - DOMAIN-SUFFIX,riot-store.co.kr
   - DOMAIN-SUFFIX,riot.com
   - DOMAIN-SUFFIX,riot.net
+  - DOMAIN-SUFFIX,riotcdn.com
   - DOMAIN-SUFFIX,riotcdn.net
+  - DOMAIN-SUFFIX,riotesports.com
+  - DOMAIN-SUFFIX,riotesportsdata.com
   - DOMAIN-SUFFIX,riotforgegames.com
   - DOMAIN-SUFFIX,riotgames.co.kr
   - DOMAIN-SUFFIX,riotgames.com
   - DOMAIN-SUFFIX,riotgames.info
+  - DOMAIN-SUFFIX,riotgames.io
   - DOMAIN-SUFFIX,riotgames.jp
   - DOMAIN-SUFFIX,riotgames.net
   - DOMAIN-SUFFIX,riotgames.tv
   - DOMAIN-SUFFIX,riotpin.com
   - DOMAIN-SUFFIX,riotpoints.com
+  - DOMAIN-SUFFIX,riotsports.com
   - DOMAIN-SUFFIX,ro-blox.com
   - DOMAIN-SUFFIX,roadblocks.com
   - DOMAIN-SUFFIX,roblocks.com
@@ -28094,6 +28109,7 @@ payload:
   - DOMAIN-SUFFIX,solidstate.com
   - DOMAIN-SUFFIX,sonematic.net
   - DOMAIN-SUFFIX,sonemic.com
+  - DOMAIN-SUFFIX,songofnunu.com
   - DOMAIN-SUFFIX,sonyclassics.com
   - DOMAIN-SUFFIX,sonyentertainmentnetwork.com
   - DOMAIN-SUFFIX,sonypictures.com
@@ -28207,14 +28223,17 @@ payload:
   - DOMAIN-SUFFIX,syosetu.com
   - DOMAIN-SUFFIX,take2games.com
   - DOMAIN-SUFFIX,tarkov.com
+  - DOMAIN-SUFFIX,teamfighttactics.com
   - DOMAIN-SUFFIX,teamneedforspeed.com
   - DOMAIN-SUFFIX,teinon.net
   - DOMAIN-SUFFIX,tellmewhygame.com
+  - DOMAIN-SUFFIX,tellstones.com
   - DOMAIN-SUFFIX,tgdaily.co.kr
   - DOMAIN-SUFFIX,theater-kktv.cdn.hinet.net
   - DOMAIN-SUFFIX,thedreadwolfrises.com
   - DOMAIN-SUFFIX,thehulubraintrust.com
   - DOMAIN-SUFFIX,thelegendarystarfy.com
+  - DOMAIN-SUFFIX,themageseeker.com
   - DOMAIN-SUFFIX,themarvelexperiencetour.com
   - DOMAIN-SUFFIX,themoviedb.org
   - DOMAIN-SUFFIX,thesims.com
@@ -28306,6 +28325,7 @@ payload:
   - DOMAIN-SUFFIX,uoherald.com
   - DOMAIN-SUFFIX,uplay.com
   - DOMAIN-SUFFIX,uxzw.club
+  - DOMAIN-SUFFIX,valorantesports.com
   - DOMAIN-SUFFIX,valve.net
   - DOMAIN-SUFFIX,valvesoftware.com
   - DOMAIN-SUFFIX,vhx.tv
@@ -28366,6 +28386,7 @@ payload:
   - DOMAIN-SUFFIX,wiisportsresort.com
   - DOMAIN-SUFFIX,wiiugamepad.com
   - DOMAIN-SUFFIX,wiivc.net
+  - DOMAIN-SUFFIX,wildriftesports.com
   - DOMAIN-SUFFIX,wimpmusic.com
   - DOMAIN-SUFFIX,wink.am
   - DOMAIN-SUFFIX,wink.ru
@@ -28816,6 +28837,7 @@ payload:
   - DOMAIN,pvr-hamivideo.cdn.hinet.net
   - DOMAIN,q676790b.pmhcjk.com
   - DOMAIN,radio.itunes.apple.com
+  - DOMAIN,riotgamespatcher-a.akamaihd.net
   - DOMAIN,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
   - DOMAIN,roblox-poc.global.ssl.fastly.net
   - DOMAIN,robloxcorp.s.llnwi.net
@@ -32079,6 +32101,7 @@ payload:
   - DOMAIN-SUFFIX,apexlegends.com
   - DOMAIN-SUFFIX,appeeres.com
   - DOMAIN-SUFFIX,arcaea.cn
+  - DOMAIN-SUFFIX,arcane.com
   - DOMAIN-SUFFIX,arcraiders.com
   - DOMAIN-SUFFIX,arknights.com
   - DOMAIN-SUFFIX,arknights.com.cn
@@ -32090,6 +32113,7 @@ payload:
   - DOMAIN-SUFFIX,astral-vector.com
   - DOMAIN-SUFFIX,awayoutgame.com
   - DOMAIN-SUFFIX,ayudanintendo.com
+  - DOMAIN-SUFFIX,bandletale.com
   - DOMAIN-SUFFIX,battle.net
   - DOMAIN-SUFFIX,battlebreakers.com
   - DOMAIN-SUFFIX,battlecare.net
@@ -32172,6 +32196,7 @@ payload:
   - DOMAIN-SUFFIX,cncrivals.com
   - DOMAIN-SUFFIX,codm.com
   - DOMAIN-SUFFIX,commandandconquer.com
+  - DOMAIN-SUFFIX,competetft.com
   - DOMAIN-SUFFIX,conquerwithcharacter.com
   - DOMAIN-SUFFIX,convrgencegame.com
   - DOMAIN-SUFFIX,cowlevel.net
@@ -32262,6 +32287,7 @@ payload:
   - DOMAIN-SUFFIX,electronicarts.fr
   - DOMAIN-SUFFIX,embark-studios.com
   - DOMAIN-SUFFIX,embark.games
+  - DOMAIN-SUFFIX,emea-competitiveops.com
   - DOMAIN-SUFFIX,enlisted.net
   - DOMAIN-SUFFIX,epicgames.com
   - DOMAIN-SUFFIX,epicgames.dev
@@ -32363,6 +32389,7 @@ payload:
   - DOMAIN-SUFFIX,heroesofthestorm.com
   - DOMAIN-SUFFIX,heroesports.com
   - DOMAIN-SUFFIX,herogame.com
+  - DOMAIN-SUFFIX,hextechmayhem.com
   - DOMAIN-SUFFIX,hgto.cc
   - DOMAIN-SUFFIX,highmoonstudios.com
   - DOMAIN-SUFFIX,historyofdota.com
@@ -32652,6 +32679,8 @@ payload:
   - DOMAIN-SUFFIX,playnintendo.com
   - DOMAIN-SUFFIX,playoverwatch.com
   - DOMAIN-SUFFIX,playparagon.com
+  - DOMAIN-SUFFIX,playriftbound.com
+  - DOMAIN-SUFFIX,playruneterra.com
   - DOMAIN-SUFFIX,playstation
   - DOMAIN-SUFFIX,playstation.com
   - DOMAIN-SUFFIX,playstation.net
@@ -32717,26 +32746,34 @@ payload:
   - DOMAIN-SUFFIX,rbxinfra.net
   - DOMAIN-SUFFIX,rbxlabs.com
   - DOMAIN-SUFFIX,rbxtrk.com
+  - DOMAIN-SUFFIX,rdatasrv.net
   - DOMAIN-SUFFIX,reachthefinals.com
   - DOMAIN-SUFFIX,realcybertron.com
   - DOMAIN-SUFFIX,realityscan.com
   - DOMAIN-SUFFIX,renovacionxboxlive.com
   - DOMAIN-SUFFIX,resella.jp
   - DOMAIN-SUFFIX,resellablue.com
+  - DOMAIN-SUFFIX,rgmerch.io
   - DOMAIN-SUFFIX,rgpub.io
   - DOMAIN-SUFFIX,riot-games.com
+  - DOMAIN-SUFFIX,riot-store.co.kr
   - DOMAIN-SUFFIX,riot.com
   - DOMAIN-SUFFIX,riot.net
+  - DOMAIN-SUFFIX,riotcdn.com
   - DOMAIN-SUFFIX,riotcdn.net
+  - DOMAIN-SUFFIX,riotesports.com
+  - DOMAIN-SUFFIX,riotesportsdata.com
   - DOMAIN-SUFFIX,riotforgegames.com
   - DOMAIN-SUFFIX,riotgames.co.kr
   - DOMAIN-SUFFIX,riotgames.com
   - DOMAIN-SUFFIX,riotgames.info
+  - DOMAIN-SUFFIX,riotgames.io
   - DOMAIN-SUFFIX,riotgames.jp
   - DOMAIN-SUFFIX,riotgames.net
   - DOMAIN-SUFFIX,riotgames.tv
   - DOMAIN-SUFFIX,riotpin.com
   - DOMAIN-SUFFIX,riotpoints.com
+  - DOMAIN-SUFFIX,riotsports.com
   - DOMAIN-SUFFIX,rmwxgame.com
   - DOMAIN-SUFFIX,ro-blox.com
   - DOMAIN-SUFFIX,ro.com
@@ -32822,6 +32859,7 @@ payload:
   - DOMAIN-SUFFIX,snkesports.com
   - DOMAIN-SUFFIX,snkplaymore.info
   - DOMAIN-SUFFIX,solidstate.com
+  - DOMAIN-SUFFIX,songofnunu.com
   - DOMAIN-SUFFIX,sonyentertainmentnetwork.com
   - DOMAIN-SUFFIX,spearhead.kr
   - DOMAIN-SUFFIX,speedhunters.com
@@ -32910,8 +32948,10 @@ payload:
   - DOMAIN-SUFFIX,taptapdada.com
   - DOMAIN-SUFFIX,tarkov.com
   - DOMAIN-SUFFIX,tcfmglobal.com
+  - DOMAIN-SUFFIX,teamfighttactics.com
   - DOMAIN-SUFFIX,teamneedforspeed.com
   - DOMAIN-SUFFIX,tellmewhygame.com
+  - DOMAIN-SUFFIX,tellstones.com
   - DOMAIN-SUFFIX,tencent-gcloud.com
   - DOMAIN-SUFFIX,tencentstart.com
   - DOMAIN-SUFFIX,testplus.cn
@@ -32923,6 +32963,7 @@ payload:
   - DOMAIN-SUFFIX,tgprocs.net
   - DOMAIN-SUFFIX,thedreadwolfrises.com
   - DOMAIN-SUFFIX,thelegendarystarfy.com
+  - DOMAIN-SUFFIX,themageseeker.com
   - DOMAIN-SUFFIX,themisweeps.com
   - DOMAIN-SUFFIX,thesims.com
   - DOMAIN-SUFFIX,thesims3.com
@@ -32962,6 +33003,7 @@ payload:
   - DOMAIN-SUFFIX,uo.com
   - DOMAIN-SUFFIX,uoherald.com
   - DOMAIN-SUFFIX,uplay.com
+  - DOMAIN-SUFFIX,valorantesports.com
   - DOMAIN-SUFFIX,valve.net
   - DOMAIN-SUFFIX,valvesoftware.com
   - DOMAIN-SUFFIX,videoxiaoyouxi.com
@@ -33004,6 +33046,7 @@ payload:
   - DOMAIN-SUFFIX,wiisportsresort.com
   - DOMAIN-SUFFIX,wiiugamepad.com
   - DOMAIN-SUFFIX,wiivc.net
+  - DOMAIN-SUFFIX,wildriftesports.com
   - DOMAIN-SUFFIX,winegame.net
   - DOMAIN-SUFFIX,wmsj.cn
   - DOMAIN-SUFFIX,wmsjsteam.com
@@ -33144,6 +33187,7 @@ payload:
   - DOMAIN,prd-priconne-redive.akamaized.net
   - DOMAIN,prodforza.blob.core.windows.net
   - DOMAIN,pubg1.battleye.com
+  - DOMAIN,riotgamespatcher-a.akamaihd.net
   - DOMAIN,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
   - DOMAIN,roblox-poc.global.ssl.fastly.net
   - DOMAIN,robloxcorp.s.llnwi.net
@@ -33219,6 +33263,7 @@ payload:
   - DOMAIN-SUFFIX,anthemgame.com
   - DOMAIN-SUFFIX,anthemthegame.com
   - DOMAIN-SUFFIX,apexlegends.com
+  - DOMAIN-SUFFIX,arcane.com
   - DOMAIN-SUFFIX,arcraiders.com
   - DOMAIN-SUFFIX,arma3.com
   - DOMAIN-SUFFIX,armaplatform.com
@@ -33227,6 +33272,7 @@ payload:
   - DOMAIN-SUFFIX,artstorm.com
   - DOMAIN-SUFFIX,awayoutgame.com
   - DOMAIN-SUFFIX,ayudanintendo.com
+  - DOMAIN-SUFFIX,bandletale.com
   - DOMAIN-SUFFIX,battle.net
   - DOMAIN-SUFFIX,battlebreakers.com
   - DOMAIN-SUFFIX,battlefield.com
@@ -33289,6 +33335,7 @@ payload:
   - DOMAIN-SUFFIX,client-update.queniuqe.com
   - DOMAIN-SUFFIX,cncrivals.com
   - DOMAIN-SUFFIX,commandandconquer.com
+  - DOMAIN-SUFFIX,competetft.com
   - DOMAIN-SUFFIX,conquerwithcharacter.com
   - DOMAIN-SUFFIX,convrgencegame.com
   - DOMAIN-SUFFIX,crashbandicoot.com
@@ -33372,6 +33419,7 @@ payload:
   - DOMAIN-SUFFIX,electronicarts.fr
   - DOMAIN-SUFFIX,embark-studios.com
   - DOMAIN-SUFFIX,embark.games
+  - DOMAIN-SUFFIX,emea-competitiveops.com
   - DOMAIN-SUFFIX,enlisted.net
   - DOMAIN-SUFFIX,epicgames.com
   - DOMAIN-SUFFIX,epicgames.dev
@@ -33440,6 +33488,7 @@ payload:
   - DOMAIN-SUFFIX,haydaygame.com
   - DOMAIN-SUFFIX,heroesofdragonage.com
   - DOMAIN-SUFFIX,heroesofthestorm.com
+  - DOMAIN-SUFFIX,hextechmayhem.com
   - DOMAIN-SUFFIX,highmoonstudios.com
   - DOMAIN-SUFFIX,historyofdota.com
   - DOMAIN-SUFFIX,historyofdota.net
@@ -33656,6 +33705,8 @@ payload:
   - DOMAIN-SUFFIX,playnintendo.com
   - DOMAIN-SUFFIX,playoverwatch.com
   - DOMAIN-SUFFIX,playparagon.com
+  - DOMAIN-SUFFIX,playriftbound.com
+  - DOMAIN-SUFFIX,playruneterra.com
   - DOMAIN-SUFFIX,playstation
   - DOMAIN-SUFFIX,playstation.com
   - DOMAIN-SUFFIX,playstation.net
@@ -33714,25 +33765,33 @@ payload:
   - DOMAIN-SUFFIX,rbxinfra.net
   - DOMAIN-SUFFIX,rbxlabs.com
   - DOMAIN-SUFFIX,rbxtrk.com
+  - DOMAIN-SUFFIX,rdatasrv.net
   - DOMAIN-SUFFIX,reachthefinals.com
   - DOMAIN-SUFFIX,realityscan.com
   - DOMAIN-SUFFIX,renovacionxboxlive.com
   - DOMAIN-SUFFIX,resella.jp
   - DOMAIN-SUFFIX,resellablue.com
+  - DOMAIN-SUFFIX,rgmerch.io
   - DOMAIN-SUFFIX,rgpub.io
   - DOMAIN-SUFFIX,riot-games.com
+  - DOMAIN-SUFFIX,riot-store.co.kr
   - DOMAIN-SUFFIX,riot.com
   - DOMAIN-SUFFIX,riot.net
+  - DOMAIN-SUFFIX,riotcdn.com
   - DOMAIN-SUFFIX,riotcdn.net
+  - DOMAIN-SUFFIX,riotesports.com
+  - DOMAIN-SUFFIX,riotesportsdata.com
   - DOMAIN-SUFFIX,riotforgegames.com
   - DOMAIN-SUFFIX,riotgames.co.kr
   - DOMAIN-SUFFIX,riotgames.com
   - DOMAIN-SUFFIX,riotgames.info
+  - DOMAIN-SUFFIX,riotgames.io
   - DOMAIN-SUFFIX,riotgames.jp
   - DOMAIN-SUFFIX,riotgames.net
   - DOMAIN-SUFFIX,riotgames.tv
   - DOMAIN-SUFFIX,riotpin.com
   - DOMAIN-SUFFIX,riotpoints.com
+  - DOMAIN-SUFFIX,riotsports.com
   - DOMAIN-SUFFIX,ro-blox.com
   - DOMAIN-SUFFIX,roadblocks.com
   - DOMAIN-SUFFIX,roblocks.com
@@ -33794,6 +33853,7 @@ payload:
   - DOMAIN-SUFFIX,snkesports.com
   - DOMAIN-SUFFIX,snkplaymore.info
   - DOMAIN-SUFFIX,solidstate.com
+  - DOMAIN-SUFFIX,songofnunu.com
   - DOMAIN-SUFFIX,sonyentertainmentnetwork.com
   - DOMAIN-SUFFIX,spearhead.kr
   - DOMAIN-SUFFIX,speedhunters.com
@@ -33871,10 +33931,13 @@ payload:
   - DOMAIN-SUFFIX,swtor.net
   - DOMAIN-SUFFIX,take2games.com
   - DOMAIN-SUFFIX,tarkov.com
+  - DOMAIN-SUFFIX,teamfighttactics.com
   - DOMAIN-SUFFIX,teamneedforspeed.com
   - DOMAIN-SUFFIX,tellmewhygame.com
+  - DOMAIN-SUFFIX,tellstones.com
   - DOMAIN-SUFFIX,thedreadwolfrises.com
   - DOMAIN-SUFFIX,thelegendarystarfy.com
+  - DOMAIN-SUFFIX,themageseeker.com
   - DOMAIN-SUFFIX,thesims.com
   - DOMAIN-SUFFIX,thesims3.com
   - DOMAIN-SUFFIX,thesims4.com
@@ -33906,6 +33969,7 @@ payload:
   - DOMAIN-SUFFIX,uo.com
   - DOMAIN-SUFFIX,uoherald.com
   - DOMAIN-SUFFIX,uplay.com
+  - DOMAIN-SUFFIX,valorantesports.com
   - DOMAIN-SUFFIX,valve.net
   - DOMAIN-SUFFIX,valvesoftware.com
   - DOMAIN-SUFFIX,vigorgame.com
@@ -33932,6 +33996,7 @@ payload:
   - DOMAIN-SUFFIX,wiisportsresort.com
   - DOMAIN-SUFFIX,wiiugamepad.com
   - DOMAIN-SUFFIX,wiivc.net
+  - DOMAIN-SUFFIX,wildriftesports.com
   - DOMAIN-SUFFIX,wmsjsteam.com
   - DOMAIN-SUFFIX,worldflipper.akamaized.net
   - DOMAIN-SUFFIX,worldflipper.jp
@@ -34030,6 +34095,7 @@ payload:
   - DOMAIN,prd-priconne-redive.akamaized.net
   - DOMAIN,prodforza.blob.core.windows.net
   - DOMAIN,pubg1.battleye.com
+  - DOMAIN,riotgamespatcher-a.akamaihd.net
   - DOMAIN,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
   - DOMAIN,roblox-poc.global.ssl.fastly.net
   - DOMAIN,robloxcorp.s.llnwi.net
@@ -64414,6 +64480,7 @@ payload:
   - DOMAIN-SUFFIX,arabysexy.mobi
   - DOMAIN-SUFFIX,aranzadi.es
   - DOMAIN-SUFFIX,arcadewank.com
+  - DOMAIN-SUFFIX,arcane.com
   - DOMAIN-SUFFIX,arcgis.com
   - DOMAIN-SUFFIX,arcgisonline.com
   - DOMAIN-SUFFIX,architectural-cadcam.com
@@ -65109,6 +65176,7 @@ payload:
   - DOMAIN-SUFFIX,bandag.cc
   - DOMAIN-SUFFIX,bandag.com
   - DOMAIN-SUFFIX,bandcamp.com
+  - DOMAIN-SUFFIX,bandletale.com
   - DOMAIN-SUFFIX,bandpage.com
   - DOMAIN-SUFFIX,bandwagonhost.com
   - DOMAIN-SUFFIX,bang-dream.com
@@ -67764,6 +67832,7 @@ payload:
   - DOMAIN-SUFFIX,compass-system.com
   - DOMAIN-SUFFIX,compass-systems.com
   - DOMAIN-SUFFIX,compass.is
+  - DOMAIN-SUFFIX,competetft.com
   - DOMAIN-SUFFIX,componentkit.org
   - DOMAIN-SUFFIX,compose-spec.io
   - DOMAIN-SUFFIX,compresspdf.new
@@ -69594,6 +69663,7 @@ payload:
   - DOMAIN-SUFFIX,embs.org
   - DOMAIN-SUFFIX,emc.com
   - DOMAIN-SUFFIX,emcs.org
+  - DOMAIN-SUFFIX,emea-competitiveops.com
   - DOMAIN-SUFFIX,emerald.com
   - DOMAIN-SUFFIX,emergingsolutions.com
   - DOMAIN-SUFFIX,emojipedia.org
@@ -72620,6 +72690,7 @@ payload:
   - DOMAIN-SUFFIX,hex.pm
   - DOMAIN-SUFFIX,hexatronik.com
   - DOMAIN-SUFFIX,hexdocs.pm
+  - DOMAIN-SUFFIX,hextechmayhem.com
   - DOMAIN-SUFFIX,hey.boo
   - DOMAIN-SUFFIX,heydoga.com
   - DOMAIN-SUFFIX,heydouga.com
@@ -79246,6 +79317,8 @@ payload:
   - DOMAIN-SUFFIX,playporngame.com
   - DOMAIN-SUFFIX,playporngames.com
   - DOMAIN-SUFFIX,playpornogames.com
+  - DOMAIN-SUFFIX,playriftbound.com
+  - DOMAIN-SUFFIX,playruneterra.com
   - DOMAIN-SUFFIX,playsexgames.xxx
   - DOMAIN-SUFFIX,playsexygame.com
   - DOMAIN-SUFFIX,playshow.io
@@ -80204,6 +80277,7 @@ payload:
   - DOMAIN-SUFFIX,rbxtrk.com
   - DOMAIN-SUFFIX,rcl07.xyz
   - DOMAIN-SUFFIX,rclon.com
+  - DOMAIN-SUFFIX,rdatasrv.net
   - DOMAIN-SUFFIX,rdb.ru
   - DOMAIN-SUFFIX,rdrom.ru
   - DOMAIN-SUFFIX,rds-yes.buzz
@@ -80423,6 +80497,7 @@ payload:
   - DOMAIN-SUFFIX,rfa.org
   - DOMAIN-SUFFIX,rferl.org
   - DOMAIN-SUFFIX,rfi.fr
+  - DOMAIN-SUFFIX,rgmerch.io
   - DOMAIN-SUFFIX,rgpub.io
   - DOMAIN-SUFFIX,rhodeislandbmw.com
   - DOMAIN-SUFFIX,rhyw.me
@@ -80434,19 +80509,25 @@ payload:
   - DOMAIN-SUFFIX,rimg.com.tw
   - DOMAIN-SUFFIX,rinvdh7.xyz
   - DOMAIN-SUFFIX,riot-games.com
+  - DOMAIN-SUFFIX,riot-store.co.kr
   - DOMAIN-SUFFIX,riot.com
   - DOMAIN-SUFFIX,riot.im
   - DOMAIN-SUFFIX,riot.net
+  - DOMAIN-SUFFIX,riotcdn.com
   - DOMAIN-SUFFIX,riotcdn.net
+  - DOMAIN-SUFFIX,riotesports.com
+  - DOMAIN-SUFFIX,riotesportsdata.com
   - DOMAIN-SUFFIX,riotforgegames.com
   - DOMAIN-SUFFIX,riotgames.co.kr
   - DOMAIN-SUFFIX,riotgames.com
   - DOMAIN-SUFFIX,riotgames.info
+  - DOMAIN-SUFFIX,riotgames.io
   - DOMAIN-SUFFIX,riotgames.jp
   - DOMAIN-SUFFIX,riotgames.net
   - DOMAIN-SUFFIX,riotgames.tv
   - DOMAIN-SUFFIX,riotpin.com
   - DOMAIN-SUFFIX,riotpoints.com
+  - DOMAIN-SUFFIX,riotsports.com
   - DOMAIN-SUFFIX,ripple.com
   - DOMAIN-SUFFIX,risextube.com
   - DOMAIN-SUFFIX,rjgsp.buzz
@@ -81690,6 +81771,7 @@ payload:
   - DOMAIN-SUFFIX,solveforx.com
   - DOMAIN-SUFFIX,sonematic.net
   - DOMAIN-SUFFIX,sonemic.com
+  - DOMAIN-SUFFIX,songofnunu.com
   - DOMAIN-SUFFIX,sonorousporn.com
   - DOMAIN-SUFFIX,sony
   - DOMAIN-SUFFIX,sony-africa.com
@@ -82509,6 +82591,7 @@ payload:
   - DOMAIN-SUFFIX,tdev.by
   - DOMAIN-SUFFIX,teacherfucksteens.com
   - DOMAIN-SUFFIX,teachmyass.com
+  - DOMAIN-SUFFIX,teamfighttactics.com
   - DOMAIN-SUFFIX,teamneedforspeed.com
   - DOMAIN-SUFFIX,teamskeet.com
   - DOMAIN-SUFFIX,teamspeak-services.com
@@ -82596,6 +82679,7 @@ payload:
   - DOMAIN-SUFFIX,tellapart.com
   - DOMAIN-SUFFIX,tellme.pw
   - DOMAIN-SUFFIX,tellmewhygame.com
+  - DOMAIN-SUFFIX,tellstones.com
   - DOMAIN-SUFFIX,temetube.xyz
   - DOMAIN-SUFFIX,temp-mail.org
   - DOMAIN-SUFFIX,templatemonster.com
@@ -82733,6 +82817,7 @@ payload:
   - DOMAIN-SUFFIX,theleakbay.com
   - DOMAIN-SUFFIX,thelegendarystarfy.com
   - DOMAIN-SUFFIX,thelittleslush.com
+  - DOMAIN-SUFFIX,themageseeker.com
   - DOMAIN-SUFFIX,theman.in
   - DOMAIN-SUFFIX,themarvelexperiencetour.com
   - DOMAIN-SUFFIX,themathsfactor.com
@@ -83640,6 +83725,7 @@ payload:
   - DOMAIN-SUFFIX,vagrantcloud.com
   - DOMAIN-SUFFIX,vagrantup.com
   - DOMAIN-SUFFIX,valor.com.br
+  - DOMAIN-SUFFIX,valorantesports.com
   - DOMAIN-SUFFIX,valoreconomico.com.br
   - DOMAIN-SUFFIX,valorinveste.com
   - DOMAIN-SUFFIX,valorinveste.com.br
@@ -84910,6 +84996,7 @@ payload:
   - DOMAIN-SUFFIX,wildeberris.ru
   - DOMAIN-SUFFIX,wildfanny.com
   - DOMAIN-SUFFIX,wildfreevideos.com
+  - DOMAIN-SUFFIX,wildriftesports.com
   - DOMAIN-SUFFIX,wildxxxhardcore.com
   - DOMAIN-SUFFIX,wiley.com
   - DOMAIN-SUFFIX,wiliberes.ru
@@ -108159,8 +108246,13 @@ payload:
   - DOMAIN-SUFFIX,svoboda.org
   - DOMAIN-SUFFIX,svobodnaevropa.bg
   - DOMAIN-SUFFIX,szabadeuropa.hu
+  - DOMAIN-SUFFIX,arcane.com
+  - DOMAIN-SUFFIX,bandletale.com
   - DOMAIN-SUFFIX,championshipseriesleague.com
+  - DOMAIN-SUFFIX,competetft.com
   - DOMAIN-SUFFIX,convrgencegame.com
+  - DOMAIN-SUFFIX,emea-competitiveops.com
+  - DOMAIN-SUFFIX,hextechmayhem.com
   - DOMAIN-SUFFIX,historyofdota.com
   - DOMAIN-SUFFIX,historyofdota.net
   - DOMAIN-SUFFIX,historyofdota.org
@@ -108190,29 +108282,46 @@ payload:
   - DOMAIN-SUFFIX,lolusercontent.com
   - DOMAIN-SUFFIX,lpl.com.cn
   - DOMAIN-SUFFIX,molesports.com
+  - DOMAIN-SUFFIX,playriftbound.com
+  - DOMAIN-SUFFIX,playruneterra.com
   - DOMAIN-SUFFIX,playvalorant.com
   - DOMAIN-SUFFIX,pvp.net
   - DOMAIN-SUFFIX,pvp.tv
+  - DOMAIN-SUFFIX,rdatasrv.net
+  - DOMAIN-SUFFIX,rgmerch.io
   - DOMAIN-SUFFIX,rgpub.io
   - DOMAIN-SUFFIX,riot-games.com
+  - DOMAIN-SUFFIX,riot-store.co.kr
   - DOMAIN-SUFFIX,riot.com
   - DOMAIN-SUFFIX,riot.net
+  - DOMAIN-SUFFIX,riotcdn.com
   - DOMAIN-SUFFIX,riotcdn.net
+  - DOMAIN-SUFFIX,riotesports.com
+  - DOMAIN-SUFFIX,riotesportsdata.com
   - DOMAIN-SUFFIX,riotforgegames.com
   - DOMAIN-SUFFIX,riotgames.co.kr
   - DOMAIN-SUFFIX,riotgames.com
   - DOMAIN-SUFFIX,riotgames.info
+  - DOMAIN-SUFFIX,riotgames.io
   - DOMAIN-SUFFIX,riotgames.jp
   - DOMAIN-SUFFIX,riotgames.net
   - DOMAIN-SUFFIX,riotgames.tv
   - DOMAIN-SUFFIX,riotpin.com
   - DOMAIN-SUFFIX,riotpoints.com
+  - DOMAIN-SUFFIX,riotsports.com
   - DOMAIN-SUFFIX,rstatic.net
   - DOMAIN-SUFFIX,ruinedking.com
+  - DOMAIN-SUFFIX,songofnunu.com
   - DOMAIN-SUFFIX,supremacy.com
   - DOMAIN-SUFFIX,supremacy.net
+  - DOMAIN-SUFFIX,teamfighttactics.com
+  - DOMAIN-SUFFIX,tellstones.com
+  - DOMAIN-SUFFIX,themageseeker.com
   - DOMAIN-SUFFIX,ulol.com
+  - DOMAIN-SUFFIX,valorantesports.com
+  - DOMAIN-SUFFIX,wildriftesports.com
   - DOMAIN,lolstatic-a.akamaihd.net
+  - DOMAIN,riotgamespatcher-a.akamaihd.net
   - DOMAIN-SUFFIX,blox.com
   - DOMAIN-SUFFIX,goblocks.com
   - DOMAIN-SUFFIX,goblox.com
