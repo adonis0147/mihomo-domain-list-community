@@ -28352,6 +28352,7 @@ payload:
   - DOMAIN-SUFFIX,viu.tv
   - DOMAIN-SUFFIX,vod360.net
   - DOMAIN-SUFFIX,vol.moe
+  - DOMAIN-SUFFIX,volna.top
   - DOMAIN-SUFFIX,vrchat.cloud
   - DOMAIN-SUFFIX,vrchat.com
   - DOMAIN-SUFFIX,vrchat.net
@@ -29934,6 +29935,7 @@ payload:
   - DOMAIN-SUFFIX,trbcdn.net
   - DOMAIN-SUFFIX,tvigle.ru
   - DOMAIN-SUFFIX,viju.ru
+  - DOMAIN-SUFFIX,volna.top
   - DOMAIN-SUFFIX,wink.am
   - DOMAIN-SUFFIX,wink.ru
   - DOMAIN,kp-config-smart-tv.akamaized.net
@@ -48032,6 +48034,7 @@ payload:
   - DOMAIN-SUFFIX,vkworkspace.kz
   - DOMAIN-SUFFIX,vmailru.net
   - DOMAIN-SUFFIX,volganet.net
+  - DOMAIN-SUFFIX,volna.top
   - DOMAIN-SUFFIX,vscale.blog
   - DOMAIN-SUFFIX,vscale.io
   - DOMAIN-SUFFIX,vtb-direct.com
@@ -84386,6 +84389,7 @@ payload:
   - DOMAIN-SUFFIX,vodafoneziggo.nl
   - DOMAIN-SUFFIX,vokevr.com
   - DOMAIN-SUFFIX,vol.moe
+  - DOMAIN-SUFFIX,volna.top
   - DOMAIN-SUFFIX,volvo
   - DOMAIN-SUFFIX,volvo-truck.nl
   - DOMAIN-SUFFIX,volvo.ca
