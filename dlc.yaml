@@ -21139,6 +21139,7 @@ payload:
   - DOMAIN-SUFFIX,reg.com
   - DOMAIN-SUFFIX,reg.ru
   - DOMAIN-SUFFIX,registeridm.com
+  - DOMAIN-SUFFIX,regprivate.ru
   - DOMAIN-SUFFIX,relap.mail.ru
   - DOMAIN-SUFFIX,relateiq.com
   - DOMAIN-SUFFIX,renderingtoolkit.org
@@ -31603,6 +31604,8 @@ payload:
   - DOMAIN-SUFFIX,quera.org
   - DOMAIN-SUFFIX,dtf.ru
   - DOMAIN-SUFFIX,joyreactor.cc
+  - DOMAIN-SUFFIX,li.ru
+  - DOMAIN-SUFFIX,liveinternet.ru
   - DOMAIN-SUFFIX,opennet.dev
   - DOMAIN-SUFFIX,opennet.ru
   - DOMAIN-SUFFIX,pikabu.ru
@@ -39326,6 +39329,7 @@ payload:
   - DOMAIN-SUFFIX,kanzlerdaddy.ru
   - DOMAIN-SUFFIX,khangar.net
   - DOMAIN-SUFFIX,ktech.team
+  - DOMAIN-SUFFIX,mediametrics.ru
   - DOMAIN-SUFFIX,noticias-rt.com
   - DOMAIN-SUFFIX,notimundo.press
   - DOMAIN-SUFFIX,oknovrossiu.ru
@@ -47759,6 +47763,7 @@ payload:
   - DOMAIN-SUFFIX,mc.yandex.ru
   - DOMAIN-SUFFIX,mcc250.pub.3gppnetwork.org
   - DOMAIN-SUFFIX,mcs.st
+  - DOMAIN-SUFFIX,mediascope.net
   - DOMAIN-SUFFIX,medrocket.me
   - DOMAIN-SUFFIX,medsi.com
   - DOMAIN-SUFFIX,medsi.pro
@@ -48075,6 +48080,7 @@ payload:
   - DOMAIN-SUFFIX,tinkoffmobile.com
   - DOMAIN-SUFFIX,tips.tips
   - DOMAIN-SUFFIX,tiwi.pro
+  - DOMAIN-SUFFIX,tns-counter.ru
   - DOMAIN-SUFFIX,tochka-tech.com
   - DOMAIN-SUFFIX,tochka.com
   - DOMAIN-SUFFIX,tok.media
@@ -48232,6 +48238,8 @@ payload:
   - DOMAIN-SUFFIX,xn--p1ai
   - DOMAIN-SUFFIX,ya.cc
   - DOMAIN-SUFFIX,yadi.sk
+  - DOMAIN-SUFFIX,yadro.com
+  - DOMAIN-SUFFIX,yadro.ru
   - DOMAIN-SUFFIX,yads.tech
   - DOMAIN-SUFFIX,yandex
   - DOMAIN-SUFFIX,yandex-ad.cn
@@ -80565,6 +80573,7 @@ payload:
   - DOMAIN-SUFFIX,regiongold.com
   - DOMAIN-SUFFIX,registerhulu.com
   - DOMAIN-SUFFIX,registeridm.com
+  - DOMAIN-SUFFIX,regprivate.ru
   - DOMAIN-SUFFIX,reiporno.com
   - DOMAIN-SUFFIX,relap.mail.ru
   - DOMAIN-SUFFIX,relateiq.com
@@ -102733,6 +102742,8 @@ payload:
   - DOMAIN-SUFFIX,sinchew.my
   - DOMAIN-SUFFIX,soccerfanz.com.my
   - DOMAIN-SUFFIX,yzzk.com
+  - DOMAIN-SUFFIX,mediascope.net
+  - DOMAIN-SUFFIX,tns-counter.ru
   - DOMAIN-SUFFIX,medium.com
   - DOMAIN-SUFFIX,medium.systems
   - DOMAIN-SUFFIX,meduza-flutter.firebaseapp.com
@@ -108395,6 +108406,7 @@ payload:
   - DOMAIN-SUFFIX,reg.cloud
   - DOMAIN-SUFFIX,reg.com
   - DOMAIN-SUFFIX,reg.ru
+  - DOMAIN-SUFFIX,regprivate.ru
   - DOMAIN-SUFFIX,docs.rw
   - DOMAIN-SUFFIX,log.rw
   - DOMAIN-SUFFIX,remna.dev
@@ -114918,6 +114930,9 @@ payload:
   - DOMAIN-SUFFIX,xvideos-cdn.com
   - DOMAIN-SUFFIX,xvideos-india.com
   - DOMAIN-SUFFIX,xvideos.com
+  - DOMAIN-SUFFIX,yadro.com
+  - DOMAIN-SUFFIX,yadro.ru
+  - DOMAIN-SUFFIX,yadrocom.ru
   - DOMAIN-SUFFIX,ads.yahoo.com
   - DOMAIN-SUFFIX,aolcdn.com
   - DOMAIN-SUFFIX,flic.kr
