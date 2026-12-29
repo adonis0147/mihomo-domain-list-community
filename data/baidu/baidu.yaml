@@ -4,6 +4,7 @@ payload:
   - +.adx.xiaodutv.com
   - +.afd.baidu.com
   - +.afdconf.baidu.com
+  - +.aipage.cn
   - +.aipage.com
   - +.antpcdn.com
   - +.apollo.auto
@@ -20,6 +21,7 @@ payload:
   - +.baiducontent.com
   - +.baidupcs.com
   - +.baidustatic.com
+  - +.baiduyijian.com
   - +.baiduyuncdn.cn
   - +.baiduyuncdn.com
   - +.baiduyuncdn.net
@@ -30,6 +32,7 @@ payload:
   - +.bce-cdn.com
   - +.bce-cdn.net
   - +.bcebos.com
+  - +.bcehost.com
   - +.bcelive.com
   - +.bdcloudapi.com
   - +.bdimg.com
@@ -51,6 +54,7 @@ payload:
   - +.cpro.baidustatic.com
   - +.cpu.baidu.com
   - +.cstm.baidu.com
+  - +.cysuo.com
   - +.dlnel.com
   - +.dlnel.org
   - +.drmcmm.baidu.com

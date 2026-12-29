@@ -80,8 +80,10 @@ payload:
   - +.ads-api-o.api.leiniao.com
   - +.ads-api-t.my7v.com
   - +.ads-api.duolingo.com
+  - +.ads-api.tiktok.com
   - +.ads-o.res.leiniao.com
   - +.ads-pixiv.net
+  - +.ads-sg.tiktok.com
   - +.ads-twitter.com
   - +.ads-union.jd.com
   - +.ads-uo.api.leiniao.com
@@ -94,6 +96,7 @@ payload:
   - +.ads.service.kugou.com
   - +.ads.sina.com
   - +.ads.sohu.com
+  - +.ads.tiktok.com
   - +.ads.trafficjunky.net
   - +.ads.uc.cn
   - +.ads.union.jd.com
@@ -171,7 +174,6 @@ payload:
   - +.analytics.163.com
   - +.analytics.cloud.unity3d.com
   - +.analytics.facebook.com
-  - +.analytics.tiktok.com
   - +.analytics.umetrip.com
   - +.analytics.vk.com
   - +.analytics.vpc.duolingo.com
@@ -195,7 +197,6 @@ payload:
   - +.appmetrica.yandex.net
   - +.appmetrica.yandex.ru
   - +.appmetrica.yango.com
-  - +.appsflyersdk.com
   - +.apptracer.ru
   - +.ar.umeng.com
   - +.ark.letv.com
@@ -600,7 +601,6 @@ payload:
   - +.stat.m.jd.com
   - +.stat.y.qq.com
   - +.stat.youku.com
-  - +.static.hotjar.com
   - +.static.javhd.com
   - +.static.sensorsdata.cn
   - +.statis.api.3g.youku.com
@@ -704,6 +704,7 @@ payload:
   - adblogger.vk.ru
   - adeventtracker.spotify.com
   - adfstat.yandex.ru
+  - ads-api.twitter.com
   - ads-gate.wildberries.ru
   - ads-img.mozilla.org
   - ads-integration.rustore.ru

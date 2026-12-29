@@ -12,6 +12,7 @@ payload:
   - +.building.fun
   - +.butterfly-static.cn
   - +.butterflyai.cn
+  - +.chat.baidu.com
   - +.chatglm.cn
   - +.chatterfly.cn
   - +.chatterfly.tencent.com
@@ -40,6 +41,7 @@ payload:
   - +.diandianlife.top
   - +.doubao-dev.com
   - +.doubao.com
+  - +.doubao.link
   - +.doubaoapps.com
   - +.doubaocdn.com
   - +.doudou.com
@@ -82,7 +84,9 @@ payload:
   - +.miaoyanai.com
   - +.mimo.mi.com
   - +.mimo.xiaomi.com
+  - +.minimax.cn
   - +.minimaxi.com
+  - +.modelscope.cn
   - +.moonshot.cn
   - +.myparallelstory.com
   - +.n.cn
@@ -96,6 +100,7 @@ payload:
   - +.qianwen.aliyun.com
   - +.qianwen.com
   - +.qianwenai.com
+  - +.qianwenaiapi.com
   - +.rwkv.cn
   - +.rwkv.com
   - +.safeskill.cn
@@ -106,6 +111,7 @@ payload:
   - +.sensenova.cn
   - +.sensetime.com
   - +.shunjing.xin
+  - +.siliconflow.cn
   - +.skillhub.cn
   - +.sleeplesshorizon.cn
   - +.stepfun.com
@@ -128,6 +134,7 @@ payload:
   - +.xiezuocat.com
   - +.xinghuo.xfyun.cn
   - +.xingyeai.com
+  - +.yiyan.baidu.com
   - +.yoma.cn
   - +.yuanbao.tencent.com
   - +.yuanqi.tencent.com
