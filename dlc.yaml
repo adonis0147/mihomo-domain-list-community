@@ -13882,6 +13882,7 @@ payload:
   - DOMAIN-SUFFIX,vfbank.ru
   - DOMAIN-SUFFIX,vlb100.ru
   - DOMAIN-SUFFIX,vlbb.ru
+  - DOMAIN-SUFFIX,vneshtbank.ru
   - DOMAIN-SUFFIX,vtb-direct.com
   - DOMAIN-SUFFIX,vtb-grants.fut.ru
   - DOMAIN-SUFFIX,vtb.com
@@ -28847,6 +28848,7 @@ payload:
   - DOMAIN,d1g1f25tn8m2e6.cloudfront.net
   - DOMAIN,d1k2us671qcoau.cloudfront.net
   - DOMAIN,d1m7jfoe9zdc1j.cloudfront.net
+  - DOMAIN,d1mgq2hv32qvw2.cloudfront.net
   - DOMAIN,d1mhjrowxxagfy.cloudfront.net
   - DOMAIN,d1ndex63qxojbr.cloudfront.net
   - DOMAIN,d1nu566dreq9vj.cloudfront.net
@@ -31337,6 +31339,7 @@ payload:
   - DOMAIN-SUFFIX,visb.org
   - DOMAIN-SUFFIX,vlb100.ru
   - DOMAIN-SUFFIX,vlbb.ru
+  - DOMAIN-SUFFIX,vneshtbank.ru
   - DOMAIN-SUFFIX,vtb-direct.com
   - DOMAIN-SUFFIX,vtb-grants.fut.ru
   - DOMAIN-SUFFIX,vtb.com
@@ -84616,6 +84619,7 @@ payload:
   - DOMAIN-SUFFIX,vmwservices.com
   - DOMAIN-SUFFIX,vmwxw.com
   - DOMAIN-SUFFIX,vnanchoi.ca
+  - DOMAIN-SUFFIX,vneshtbank.ru
   - DOMAIN-SUFFIX,vnware.net
   - DOMAIN-SUFFIX,voa.gov
   - DOMAIN-SUFFIX,voaafaanoromoo.com
@@ -98302,6 +98306,7 @@ payload:
   - DOMAIN-SUFFIX,max.com
   - DOMAIN-SUFFIX,maxgo.com
   - DOMAIN-SUFFIX,redbyhbo.com
+  - DOMAIN,d1mgq2hv32qvw2.cloudfront.net
   - DOMAIN-SUFFIX,botstop.com
   - DOMAIN-SUFFIX,hcaptcha.com
   - DOMAIN-SUFFIX,hcaptchastatus.com
@@ -115092,7 +115097,6 @@ payload:
   - DOMAIN-SUFFIX,xvideos-india.com
   - DOMAIN-SUFFIX,xvideos.com
   - DOMAIN-SUFFIX,yadro.com
-  - DOMAIN-SUFFIX,yadro.ru
   - DOMAIN-SUFFIX,yadrocom.ru
   - DOMAIN-SUFFIX,ads.yahoo.com
   - DOMAIN-SUFFIX,aolcdn.com
