@@ -59,6 +59,7 @@ payload:
   - +.eduyun.cn
   - +.eoffcn.com
   - +.eol.cn
+  - +.ezijing.com
   - +.fbstatic.cn
   - +.fenbi.com
   - +.fenbike.cn
@@ -70,6 +71,8 @@ payload:
   - +.gaojidata.com
   - +.gaokao.cn
   - +.gaokao.com
+  - +.gaotu.cn
+  - +.gaotu100.com
   - +.gatzs.com.cn
   - +.gfbzb.cn
   - +.gfbzb.com
@@ -77,7 +80,10 @@ payload:
   - +.gfbzb.gov.cn
   - +.gfbzb.net
   - +.gk100.com
+  - +.gsxcdn.com
+  - +.gsxtj.com
   - +.guojibk.com
+  - +.gwy.com
   - +.gzasc.com
   - +.hanyuguoxue.com
   - +.haofenshu.com
@@ -175,6 +181,8 @@ payload:
   - +.xmcimg.com
   - +.xueersi.com
   - +.xuetangx.com
+  - +.yangcong345.com
+  - +.yangcongxueyuan.com
   - +.ybccode.com
   - +.yeshj.com
   - +.yooc.me

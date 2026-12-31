@@ -31,10 +31,12 @@ payload:
   - +.mioffice.cn
   - +.miot-spec.org
   - +.mipay.com
+  - +.mipay.net
   - +.misc.in.duokanbox.com
   - +.mitvos.com
   - +.miui.com
   - +.miwifi.com
+  - +.mixiaojin.com
   - +.sentry.d.mi.com
   - +.sentry.d.xiaomi.net
   - +.stats.music.xiaomi.com
@@ -47,6 +49,7 @@ payload:
   - +.xiaomi.cn
   - +.xiaomi.com
   - +.xiaomi.net
+  - +.xiaomiauto.com
   - +.xiaomicp.com
   - +.xiaomidns.cn
   - +.xiaomidns.com
